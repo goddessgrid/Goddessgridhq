@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>GODDESSGRIDHQ — Citas, Cams y Novia IA | Elige tu plan esta noche</title>
+<meta name="description" content="3 experiencias para mayores de 18: citas verificadas, shows en vivo y tu novia virtual con IA. Registro en 30 segundos.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@400;600;800;900&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   GODDESSGRIDHQ — negro + oro · i18n ES/EN · 100% RESPONSIVE
+   ============================================================ */
+:root{
+  --bg:#080604; --bg2:#0e0b06; --panel:#151006; --panel2:#100c05;
+  --ink:#f6ecd4; --muted:#b3a179; --line:rgba(212,175,55,.18);
+  --gold:#f2c14e; --gold-hi:#ffdf8e; --gold-dk:#8a6a1f;
+  --amber:#d4881f; --amber-dk:#7c4c0e;
+  --champ:#ffe3a0; --champ-dk:#8f7430;
+  --red:#ff4747;
+  --fd:'Unbounded',sans-serif; --fb:'Manrope',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:500 16px/1.6 var(--fb);overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+::selection{background:var(--gold);color:#1a1204}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:#3a2f14;border-radius:6px}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none;touch-action:manipulation}
+button{font-family:inherit;cursor:pointer;touch-action:manipulation}
+section[id]{scroll-margin-top:20px}
+
+.bg-glow{position:fixed;inset:0;z-index:-2;pointer-events:none;background:
+  radial-gradient(900px 520px at 88% -12%,rgba(242,193,78,.14),transparent 60%),
+  radial-gradient(820px 540px at -8% 28%,rgba(212,136,31,.11),transparent 60%),
+  radial-gradient(760px 500px at 72% 108%,rgba(255,227,160,.08),transparent 60%)}
+.noise{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ══════════ BANNER PUBLICITARIO SUPERIOR (solo móvil) ══════════ */
+.ad-top{display:none}
+@media (max-width:760px){
+  body{padding-top:60px;transition:padding-top .45s ease}
+  body.ad-gone{padding-top:0}
+  .ad-top{display:flex;justify-content:center;align-items:center;min-height:56px;
+    position:fixed;top:0;left:0;right:0;z-index:95;background:#0d0a05;
+    border-bottom:1px solid var(--line);overflow:hidden;
+    transition:transform .45s ease,opacity .45s ease}
+  .ad-top.hide{transform:translateY(-102%);opacity:0;pointer-events:none}
+  .ad-top iframe{max-width:100%;display:block}
+}
+
+.wrap{width:min(1180px,92%);margin-inline:auto}
+section{position:relative;padding:clamp(64px,9vw,110px) 0}
+
+.hl{display:inline-block;background:var(--gold);color:#1a1204;padding:.04em .18em;
+  transform:skewX(-5deg);box-shadow:5px 6px 0 rgba(0,0,0,.45)}
+.hl.amber{background:var(--amber);color:#1a0f02}
+.hl.champ{background:var(--champ);color:#241a04}
+.sub{color:var(--muted);max-width:56ch;margin-top:14px}
+
+/* Ticker */
+.ticker{background:#0d0a05;border-bottom:1px solid var(--line);overflow:hidden}
+.ticker-in{display:flex;width:max-content;animation:tick 34s linear infinite}
+.ticker-in span{display:inline-flex;align-items:center;gap:8px;padding:9px 22px;
+  font:700 11px var(--fb);letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.ticker-in i{font-style:normal;color:var(--gold)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* Header */
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:12px}
+.logo{font:900 clamp(13px,2.4vw,19px) var(--fd);letter-spacing:1px;display:flex;align-items:center;gap:9px;white-space:nowrap}
+.logo b{color:var(--gold);font-weight:900}
+.logo .beat{width:10px;height:10px;border-radius:50%;background:var(--gold);animation:beat 1.4s ease-in-out infinite;flex:0 0 auto}
+@keyframes beat{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.6}}
+.top-r{display:flex;align-items:center;gap:12px}
+.chip18{border:1px solid var(--line);border-radius:8px;padding:5px 10px;font:800 11px var(--fb);color:var(--muted)}
+.btn-mini{background:var(--gold);color:#1a1204;font:800 12px var(--fd);letter-spacing:1px;
+  padding:11px 18px;border-radius:10px;box-shadow:0 4px 0 var(--gold-dk);transition:.18s;white-space:nowrap}
+.btn-mini:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--gold-dk)}
+
+/* Apertura */
+.hero{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(28px,5vw,64px);align-items:center;padding-top:clamp(30px,5vw,64px)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font:800 clamp(9px,1.4vw,11px) var(--fd);letter-spacing:2.5px;
+  color:var(--gold);border:1px solid rgba(242,193,78,.35);border-radius:999px;padding:8px 16px;margin-bottom:24px}
+.kicker b{width:7px;height:7px;border-radius:50%;background:var(--red);animation:beat 1.2s infinite}
+h1{font:900 clamp(1.5rem,7vw,3.8rem)/1.1 var(--fd);letter-spacing:-.5px;text-transform:uppercase;overflow-wrap:break-word}
+h1 .l2{display:block;margin-top:10px}
+.scr{min-height:1em}
+.squig{position:relative;display:inline-block}
+.squig svg{position:absolute;left:0;bottom:-10px;width:100%;height:14px;overflow:visible}
+.squig path{stroke:var(--gold);stroke-width:5;fill:none;stroke-linecap:round;
+  stroke-dasharray:320;stroke-dashoffset:320;animation:draw 1.1s .9s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.trust-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+.trust-row span{border:1px solid var(--line);border-radius:999px;padding:8px 15px;font:700 clamp(11px,1.5vw,12.5px) var(--fb);color:var(--muted)}
+.trust-row b{color:var(--gold)}
+.cue{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font:800 12px var(--fd);
+  letter-spacing:2px;color:var(--muted);text-transform:uppercase}
+.cue i{font-style:normal;color:var(--gold);animation:bounce 1.6s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+.live-panel{position:relative;background:linear-gradient(180deg,var(--panel),var(--panel2));
+  border:1px solid var(--line);border-radius:18px;padding:22px 22px 16px;
+  box-shadow:0 34px 90px rgba(0,0,0,.55)}
+.lp-head{display:flex;align-items:center;gap:10px;font:800 clamp(10px,1.4vw,12px) var(--fd);letter-spacing:2px;
+  padding-bottom:14px;border-bottom:1px solid var(--line)}
+.lp-head .dot{width:9px;height:9px;border-radius:50%;background:var(--red);animation:beat 1.1s infinite;flex:0 0 auto}
+.lp-head em{margin-left:auto;font:700 11px var(--fb);color:var(--champ);font-style:normal;white-space:nowrap;text-align:right}
+#feed{list-style:none;min-height:262px}
+.fi{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px dashed rgba(242,193,78,.14);animation:fin .5s ease}
+@keyframes fin{from{opacity:0;transform:translateY(-10px)}}
+.fi img{width:36px;height:36px;border-radius:50%;border:2px solid var(--acc,var(--gold));flex:0 0 auto}
+.fi p{font-size:13.5px;line-height:1.4;min-width:0}
+.fi em{font-style:normal;font-weight:800;color:var(--acc,var(--gold))}
+.fi small{display:block;font-size:11px;color:var(--muted)}
+.fl{position:absolute;font-size:20px;pointer-events:none;opacity:.85;animation:float 6s ease-in-out infinite}
+.fl1{top:-16px;right:34px}.fl2{bottom:-12px;left:-12px;animation-delay:1.6s;font-size:16px}.fl3{top:44%;right:-14px;animation-delay:3s;font-size:14px}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-12px) rotate(5deg)}}
+
+/* Carrusel */
+.of-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:clamp(30px,4vw,46px)}
+.bonus{display:inline-flex;align-items:center;gap:8px;background:rgba(242,193,78,.08);
+  border:1px solid rgba(242,193,78,.4);color:var(--gold);border-radius:999px;
+  padding:9px 16px;font:800 clamp(11px,1.5vw,12px) var(--fb);letter-spacing:.5px;animation:glowp 2.2s infinite}
+@keyframes glowp{0%,100%{box-shadow:0 0 0 0 rgba(242,193,78,.25)}50%{box-shadow:0 0 0 8px rgba(242,193,78,0)}}
+.hint{width:100%;font-size:13px;color:var(--muted)}
+
+.car{position:relative}
+.car-vp{overflow:hidden;padding:10px 4px 26px}
+.car-track{display:flex;gap:clamp(14px,2.4vw,28px);align-items:stretch;
+  transition:transform .65s cubic-bezier(.2,.8,.2,1);will-change:transform;touch-action:pan-y}
+.car-track.drag{transition:none;cursor:grabbing}
+
+.slide{flex:0 0 var(--sw,76%);opacity:.35;transform:scale(.93);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1);
+  background:linear-gradient(180deg,var(--panel),var(--panel2));
+  border:1px solid color-mix(in srgb,var(--acc) 34%,transparent);
+  border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.slide.on{opacity:1;transform:none;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.c-date{--acc:var(--gold); --acc-dk:var(--gold-dk); --acc-soft:rgba(242,193,78,.13)}
+.c-cam {--acc:var(--amber);--acc-dk:var(--amber-dk);--acc-soft:rgba(212,136,31,.14)}
+.c-ia  {--acc:var(--champ);--acc-dk:var(--champ-dk);--acc-soft:rgba(255,227,160,.12)}
+
+.s-media{position:relative;height:clamp(160px,26vw,212px);overflow:hidden;
+  background:radial-gradient(120% 95% at 50% 30%,rgba(242,193,78,.16),transparent 62%),#0a0805}
+.s-media svg{width:100%;height:100%;animation:kb 16s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07) translateY(-4px)}}
+.svg-pulse{animation:beat 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.tw1{animation:tw 2.4s ease-in-out infinite}
+.tw2{animation:tw 2.4s .8s ease-in-out infinite}
+.tw3{animation:tw 2.4s 1.5s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.ring{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.eq-svg rect{transform-box:fill-box;transform-origin:center bottom;animation:eq .9s ease-in-out infinite}
+.eq-svg rect:nth-child(2){animation-delay:.15s}
+.eq-svg rect:nth-child(3){animation-delay:.3s}
+@keyframes eq{0%,100%{transform:scaleY(.4)}50%{transform:scaleY(1)}}
+
+.s-badge{position:absolute;top:12px;left:12px;background:#0d0903e6;border:1px solid var(--acc);
+  color:var(--acc);font:800 clamp(9px,1.3vw,10.5px) var(--fd);letter-spacing:1.4px;padding:6px 11px;border-radius:8px;
+  display:inline-flex;align-items:center;gap:8px;text-transform:uppercase;z-index:2;max-width:calc(100% - 24px)}
+.s-badge .rdot{width:7px;height:7px;border-radius:50%;background:var(--red);animation:beat 1s infinite;flex:0 0 auto}
+
+.s-body{padding:clamp(20px,3vw,28px) clamp(18px,3vw,32px) clamp(22px,3vw,30px);display:flex;flex-direction:column;gap:13px;flex:1}
+.s-body h3{font:800 clamp(1.15rem,2.4vw,1.55rem) var(--fd);letter-spacing:.5px;color:var(--gold-hi);overflow-wrap:break-word}
+.s-tag{color:var(--muted);font-size:14.5px;margin-top:-5px}
+.s-list{list-style:none;display:grid;gap:9px}
+.s-list li{display:flex;gap:10px;font-size:14.5px}
+.s-list li::before{content:"✓";color:var(--acc);font-weight:800;flex:0 0 auto}
+.s-proof{margin-top:auto;display:flex;align-items:center;gap:8px;font:700 12.5px var(--fb);
+  color:var(--acc);background:var(--acc-soft);border:1px dashed color-mix(in srgb,var(--acc) 45%,transparent);
+  border-radius:10px;padding:9px 13px;flex-wrap:wrap}
+
+/* Roster IA */
+.ia-roster{background:rgba(255,227,160,.05);border:1px solid rgba(255,227,160,.22);border-radius:12px;padding:11px 13px}
+.ia-rlab{font:800 10px var(--fd);letter-spacing:2px;color:var(--champ);text-transform:uppercase}
+.ia-live{float:right;font:800 11px var(--fb);color:var(--gold)}
+.ia-names{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.ia-names::-webkit-scrollbar{display:none}
+.ia-girl{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;min-width:56px;
+  font:700 11px var(--fb);color:var(--muted);transition:.3s}
+.ia-girl img{width:42px;height:42px;border-radius:50%;filter:grayscale(.6);border:2px solid rgba(242,193,78,.25);transition:.3s}
+.ia-girl.on{color:var(--champ)}
+.ia-girl.on img{filter:none;border-color:var(--champ);box-shadow:0 0 0 3px rgba(255,227,160,.18)}
+.ia-girl.on::after{content:"";position:absolute;top:0;right:6px;width:9px;height:9px;border-radius:50%;
+  background:#6fe08a;border:2px solid #100c05;animation:beat 1.4s infinite}
+
+.ai-demo{background:#0d0a06;border:1px solid rgba(255,227,160,.25);border-radius:12px;padding:12px 14px;min-height:74px}
+.ai-demo .who{font:800 10px var(--fd);letter-spacing:2px;color:var(--champ);display:flex;gap:6px;align-items:center}
+.ai-demo .who::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--champ);animation:beat 1.4s infinite;flex:0 0 auto}
+.ai-demo .msg{margin-top:6px;font-size:14px;min-height:22px;color:#fdf3da;overflow-wrap:break-word}
+.typing{display:inline-flex;gap:4px;padding:4px 0}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--champ);animation:tp 1s infinite}
+.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
+@keyframes tp{0%,100%{transform:translateY(0);opacity:.4}50%{transform:translateY(-5px);opacity:1}}
+
+/* CTA */
+.cta{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;width:100%;
+  padding:16px 14px 13px;background:var(--acc);color:#1a1204;border-radius:13px;text-align:center;
+  font:800 clamp(12.5px,1.8vw,15.5px)/1.25 var(--fd);letter-spacing:.5px;box-shadow:0 7px 0 var(--acc-dk);
+  transition:transform .16s,box-shadow .16s;overflow:hidden;overflow-wrap:break-word}
+.cta small{font:700 clamp(10px,1.4vw,11.5px) var(--fb);letter-spacing:.4px;opacity:.72;text-transform:uppercase}
+.cta:hover{transform:translateY(-3px);box-shadow:0 10px 0 var(--acc-dk)}
+.cta:active{transform:translateY(2px);box-shadow:0 3px 0 var(--acc-dk)}
+.slide.on .cta::after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;
+  background:linear-gradient(105deg,transparent,rgba(255,255,255,.5),transparent);
+  transform:skewX(-20deg);animation:shine 2.8s ease-in-out infinite}
+@keyframes shine{0%{left:-80%}55%,100%{left:130%}}
+
+.car-arr{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:58px;height:58px;
+  border-radius:50%;border:1px solid var(--line);background:#120d05ee;color:var(--ink);
+  font:800 26px var(--fd);transition:.2s}
+.car-arr:hover{background:var(--gold);border-color:var(--gold);color:#1a1204;transform:translateY(-50%) scale(1.08)}
+.car-prev{left:-12px}.car-next{right:-12px}
+.dots{display:flex;justify-content:center;gap:10px;margin-top:6px}
+.dots button{width:12px;height:12px;border-radius:99px;border:1px solid var(--line);background:transparent;transition:.3s;padding:0}
+.dots button.on{width:38px;background:var(--gold);border-color:var(--gold)}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;
+  border:1.5px solid var(--pacc);color:var(--pacc);background:transparent;
+  font:800 clamp(10.5px,1.5vw,12.5px) var(--fd);letter-spacing:1.2px;transition:.22s;text-transform:uppercase}
+.pill:hover{transform:translateY(-2px)}
+.pill.on{background:var(--pacc);color:#1a1204;box-shadow:0 5px 0 color-mix(in srgb,var(--pacc) 55%,#000)}
+.p1{--pacc:var(--gold)}.p2{--pacc:var(--amber)}.p3{--pacc:var(--champ)}
+
+/* Cifras */
+.stats{background:var(--bg2);border-block:1px solid var(--line);padding:clamp(40px,6vw,64px) 0}
+.stats-g{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,26px)}
+.stat b{display:block;font:900 clamp(1.5rem,3.4vw,2.6rem) var(--fd);color:var(--ink)}
+.stat span{font:700 clamp(10px,1.4vw,12px) var(--fb);letter-spacing:1.4px;text-transform:uppercase;color:var(--muted)}
+.stat:nth-child(1) b{color:var(--gold)}.stat:nth-child(2) b{color:var(--amber)}
+.stat:nth-child(3) b{color:var(--champ)}.stat:nth-child(4) b{color:var(--gold-hi)}
+
+/* Cómo funciona */
+.how{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(30px,5vw,70px)}
+.how-l{position:sticky;top:90px;align-self:start}
+.how-l h2{font:900 clamp(1.55rem,3.2vw,2.6rem)/1.18 var(--fd);text-transform:uppercase;margin:16px 0 18px}
+.how-note{border-left:3px solid var(--gold);padding:10px 0 10px 16px;color:var(--muted);font-size:14.5px;max-width:38ch}
+.step{position:relative;border-left:2px solid rgba(242,193,78,.15);padding:6px 0 38px 28px}
+.step:last-child{padding-bottom:6px}
+.step::before{content:"";position:absolute;left:-7px;top:14px;width:12px;height:12px;border-radius:50%;
+  background:var(--bg);border:2px solid rgba(242,193,78,.3);transition:.3s}
+.step.on::before{background:var(--st);border-color:var(--st);box-shadow:0 0 0 6px color-mix(in srgb,var(--st) 22%,transparent)}
+.step .num{font:900 clamp(2.4rem,5vw,3.4rem)/1 var(--fd);color:transparent;-webkit-text-stroke:1.5px rgba(242,193,78,.3);transition:.3s}
+.step.on .num{-webkit-text-stroke:1.5px var(--st)}
+.step h4{font:800 1.1rem var(--fd);margin:8px 0 8px;color:var(--gold-hi)}
+.step p{color:var(--muted);font-size:15px;max-width:52ch}
+.st1{--st:var(--gold)}.st2{--st:var(--amber)}.st3{--st:var(--champ)}
+
+/* Comparativa (grid) */
+.cmp-scroll{overflow-x:auto;margin-top:clamp(26px,4vw,40px);border:1px solid var(--line);border-radius:16px;
+  background:var(--panel2);-webkit-overflow-scrolling:touch}
+.cmp{min-width:680px}
+.cmp-row{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr}
+.cmp-c{display:flex;align-items:center;justify-content:center;text-align:center;
+  padding:clamp(13px,2vw,17px) clamp(12px,2vw,18px);
+  border-bottom:1px solid rgba(242,193,78,.09);font-size:clamp(12.5px,1.6vw,14.5px);min-width:0}
+.cmp-row:last-child .cmp-c{border-bottom:none}
+.cmp-c.lab{justify-content:flex-start;text-align:left;color:var(--muted);font-weight:700}
+.cmp-c:nth-child(2){background:rgba(242,193,78,.05)}
+.cmp-head .cmp-c{font:800 clamp(10.5px,1.5vw,12px) var(--fd);letter-spacing:1.2px;text-transform:uppercase;
+  padding-top:22px;padding-bottom:16px}
+.h-gold{color:var(--gold)}.h-amber{color:var(--amber)}.h-champ{color:var(--champ)}
+.cmp .ok{color:var(--gold);font-weight:800}
+.cmp .top{color:var(--gold-hi);font-weight:800}
+
+/* Testimonios (postales rotativas) */
+.tm-grid{display:flex;flex-wrap:wrap;gap:clamp(20px,3vw,30px) clamp(18px,3vw,26px);justify-content:center;
+  margin-top:clamp(36px,5vw,52px);padding:6px 4px;transition:opacity .3s ease,transform .3s ease}
+.tm-grid.fade{opacity:0;transform:translateY(12px)}
+.tm{width:min(284px,100%);background:#f3ead6;color:#241a0e;border-radius:6px;padding:26px 22px 18px;position:relative;
+  box-shadow:0 22px 50px rgba(0,0,0,.55);transition:transform .35s ease;animation:tmin .6s both}
+@keyframes tmin{from{opacity:0}}
+.tm::before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%) rotate(-2deg);
+  width:92px;height:26px;background:rgba(242,193,78,.55);box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.tm:nth-child(1){transform:rotate(-3deg)}
+.tm:nth-child(2){transform:rotate(2deg) translateY(20px)}
+.tm:nth-child(3){transform:rotate(-1.5deg)}
+.tm:nth-child(4){transform:rotate(2.5deg) translateY(14px)}
+.tm:nth-child(5){transform:rotate(-2deg) translateY(8px)}
+.tm:hover{transform:rotate(0) translateY(-6px) scale(1.03);z-index:2}
+.tm .stars{color:#b8860b;letter-spacing:2px;font-size:14px}
+.tm p{font-size:14px;line-height:1.55;margin:10px 0 16px}
+.tm .who{display:flex;align-items:center;gap:10px;border-top:1px dashed rgba(0,0,0,.18);padding-top:12px}
+.tm .who img{width:40px;height:40px;border-radius:50%;flex:0 0 auto}
+.tm .who b{font-size:13.5px;display:block}
+.tm .who small{font-size:11.5px;color:#8a744a}
+
+/* FAQ */
+.faq{max-width:760px;margin:clamp(30px,4vw,44px) auto 0;padding-inline:2px}
+details{background:var(--panel2);border:1px solid var(--line);border-radius:13px;padding:0;margin-bottom:13px;overflow:hidden}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;
+  padding:clamp(16px,2.4vw,19px) clamp(16px,2.8vw,22px);font:800 clamp(12px,1.7vw,13.5px) var(--fd);letter-spacing:.4px;cursor:pointer;transition:.2s}
+summary:hover{color:var(--gold)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 26px/1 var(--fd);color:var(--gold);transition:transform .3s;flex:0 0 auto}
+details[open] summary::after{transform:rotate(45deg)}
+details .ans{padding:0 clamp(16px,2.8vw,22px) 20px;color:var(--muted);font-size:14.5px}
+
+/* Cierre */
+.final-box{background:linear-gradient(135deg,#1c1507,#0e0a04);border:1px solid var(--line);
+  border-radius:22px;padding:clamp(36px,6vw,70px) clamp(20px,4vw,60px);text-align:center;position:relative;overflow:hidden}
+.final-box::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(500px 260px at 50% -20%,rgba(242,193,78,.22),transparent 70%)}
+.final-box h2{font:900 clamp(1.6rem,4vw,3rem)/1.15 var(--fd);text-transform:uppercase;position:relative}
+.final-box p{position:relative;color:var(--muted);margin:16px auto 28px;max-width:46ch}
+.cta-final{position:relative;display:inline-flex;flex-direction:column;align-items:center;gap:4px;
+  background:var(--gold);color:#1a1204;font:800 clamp(14px,2vw,17px) var(--fd);letter-spacing:.8px;
+  padding:clamp(16px,2.4vw,20px) clamp(26px,4vw,44px);border-radius:14px;box-shadow:0 8px 0 var(--gold-dk);transition:.18s}
+.cta-final small{font:700 12px var(--fb);opacity:.7;text-transform:uppercase;letter-spacing:.5px}
+.cta-final:hover{transform:translateY(-3px);box-shadow:0 11px 0 var(--gold-dk)}
+
+/* Footer */
+footer{border-top:1px solid var(--line);padding:40px 0 120px;color:var(--muted);font-size:13px}
+.f-grid{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:flex-start}
+.f-links{display:flex;gap:18px;flex-wrap:wrap}
+.f-links a:hover{color:var(--gold)}
+.f-legal{margin-top:22px;max-width:900px;line-height:1.6;font-size:12px;color:#8a7a55}
+
+/* Barra fija */
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;
+  justify-content:space-between;gap:12px;padding:12px clamp(14px,4vw,44px);
+  padding-bottom:calc(12px + env(safe-area-inset-bottom));
+  background:#120d05f5;border-top:1px solid var(--line);backdrop-filter:blur(6px);
+  transform:translateY(130%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.sbar.show{transform:none}
+.sbar p{font:800 clamp(10.5px,1.6vw,13px) var(--fd);letter-spacing:1px;min-width:0}
+.sbar p i{font-style:normal;animation:beat 1.2s infinite;display:inline-block;color:var(--red)}
+.sbar p span:last-of-type{color:var(--muted);font:700 11px var(--fb);letter-spacing:.5px}
+.sbar-btn{background:var(--gold);color:#1a1204;font:800 clamp(10.5px,1.6vw,13px) var(--fd);letter-spacing:1px;
+  padding:12px clamp(14px,2.4vw,24px);border-radius:11px;box-shadow:0 4px 0 var(--gold-dk);transition:.18s;white-space:nowrap;flex:0 0 auto}
+.sbar-btn:hover{transform:translateY(-2px)}
+
+/* Toasts */
+#toasts{position:fixed;left:16px;bottom:100px;z-index:70;display:flex;flex-direction:column;gap:10px;pointer-events:none;max-width:340px}
+.toast{display:flex;align-items:center;gap:12px;background:#171006;border:1px solid rgba(242,193,78,.18);
+  border-left:3px solid var(--tc,var(--gold));border-radius:11px;padding:11px 16px;
+  box-shadow:0 16px 44px rgba(0,0,0,.5);animation:tin .5s cubic-bezier(.2,.8,.2,1)}
+.toast img{width:34px;height:34px;border-radius:50%;flex:0 0 auto}
+.toast p{font-size:12.5px;line-height:1.4;min-width:0}
+.toast em{font-style:normal;font-weight:800;color:var(--tc,var(--gold))}
+.toast small{display:block;font-size:10.5px;color:var(--muted)}
+.toast.out{opacity:0;transform:translateX(-24px);transition:.4s}
+@keyframes tin{from{opacity:0;transform:translateX(-34px)}}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* ══════════ RESPONSIVE ══════════ */
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr}
+  .how{grid-template-columns:1fr}
+  .how-l{position:static}
+  .stats-g{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  .car-arr{display:none}
+  .slide{--sw:86%}
+  .sbar p span:last-of-type{display:none}
+  .cmp-c:first-child{position:sticky;left:0;z-index:2;background:var(--panel2);
+    box-shadow:10px 0 14px -10px rgba(0,0,0,.9)}
+  #toasts{left:12px;right:12px;max-width:none}
+  .toast{max-width:100%}
+}
+@media (max-width:600px){
+  .tm{width:100%;transform:none}
+  .tm:nth-child(even){transform:rotate(1deg)}
+  .tm:nth-child(odd){transform:rotate(-1deg)}
+  .fl3{display:none}
+}
+@media (max-width:560px){
+  .wrap{width:min(1180px,94%)}
+  .top{padding:14px 0}
+  .logo{font-size:13px;letter-spacing:.5px;gap:7px}
+  .chip18{padding:4px 8px;font-size:10px}
+  .btn-mini{padding:9px 13px;font-size:10.5px;letter-spacing:.5px}
+  .hero{padding-top:18px}
+  .kicker{padding:7px 13px;letter-spacing:2px}
+  .trust-row span{padding:7px 12px}
+  .cue{margin-top:22px}
+  .live-panel{padding:16px 16px 12px}
+  #feed{min-height:238px}
+  .fi p{font-size:12.5px}
+  .s-badge{padding:5px 9px;letter-spacing:1px}
+  .s-tag{font-size:13.5px}
+  .s-list li{font-size:13.5px}
+  .s-proof{font-size:12px;padding:8px 11px}
+  .ia-live{font-size:10px}
+  .ai-demo .msg{font-size:13px}
+  .pill{padding:10px 16px;letter-spacing:1px}
+  .step{padding-left:22px;padding-bottom:30px}
+  .step p{font-size:14px}
+  .cmp-c{padding:11px 12px}
+  .final-box p{font-size:14.5px}
+  footer{padding-bottom:130px}
+}
+@media (max-width:380px){
+  .logo{font-size:12px}
+  .btn-mini{padding:8px 11px}
+  .stats-g{gap:14px}
+  .stat b{font-size:1.35rem}
+  .pill{padding:9px 13px;gap:6px}
+}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.001s !important;animation-iteration-count:1 !important;transition-duration:.001s !important}
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none}
+  .ticker-in{animation:none;width:auto}
+  .slide.on .cta::after{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════ BANNER PUBLICITARIO (solo móvil · se oculta al 15% de scroll) ══════════ -->
+<div id="adTop" class="ad-top" aria-hidden="true"></div>
+
+<div class="bg-glow"></div>
+<div class="noise"></div>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-in" id="tickerIn"></div></div>
+
+<div class="wrap">
+
+  <header class="top">
+    <div class="logo"><span class="beat"></span><span><b>GODDESS</b>GRIDHQ</span></div>
+    <div class="top-r">
+      <span class="chip18">+18</span>
+      <a href="#ofertas" class="btn-mini" data-i18n="start">EMPEZAR →</a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div>
+      <span class="kicker"><b></b> <span data-i18n="kick">3 EXPERIENCIAS · 1 DECISIÓN · 18+</span></span>
+      <h1>
+        <span class="scr" data-i18n="h1a" data-text="ELIGE TU PLAN">ELIGE TU PLAN</span>
+        <span class="l2"><span class="scr" data-i18n="h1b" data-text="PARA">PARA</span>
+        <span class="squig"><span class="scr" data-i18n="h1c" data-text="ESTA NOCHE">ESTA NOCHE</span><svg viewBox="0 0 240 14" preserveAspectRatio="none"><path d="M4 9 C 40 2, 80 13, 120 7 S 200 3, 236 8"/></svg></span></span>
+      </h1>
+      <p class="sub" data-i18n="heroSub">Citas con personas reales y verificadas, shows en vivo o una novia virtual con IA que te escribe primero. Registro en 30 segundos — tú marcas el ritmo.</p>
+      <div class="trust-row">
+        <span data-i18n="tr1">★ 4,8/5 valoración media</span>
+        <span data-i18n="tr2">👥 +2,4M usuarios activos</span>
+        <span data-i18n="tr3">🔒 Discreción total</span>
+      </div>
+      <span class="cue"><span data-i18n="cue">Desliza las ofertas</span> <i>▼</i></span>
+    </div>
+
+    <div class="live-panel rv">
+      <span class="fl fl1">💘</span><span class="fl fl2">👑</span><span class="fl fl3">✨</span>
+      <div class="lp-head"><span class="dot"></span> <span data-i18n="lpTitle">ACTIVIDAD EN VIVO</span> <em id="lp-count"></em></div>
+      <ul id="feed"></ul>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ CARRUSEL DE OFERTAS ══════════ -->
+<section id="ofertas">
+  <div class="wrap">
+    <div class="of-head">
+      <div>
+        <span class="bonus" data-i18n="bonus">🔥 Bono de primer registro activo ahora</span>
+        <h2 class="rv" style="font:900 clamp(1.6rem,3.6vw,2.9rem) var(--fd);text-transform:uppercase;margin-top:18px">
+          <span data-i18n="ofA">LAS 3</span> <span class="hl" data-i18n="ofB">OFERTAS</span>
+        </h2>
+        <p class="hint" data-i18n="hint">← Arrastra, usa las flechas o toca un botón para cambiar de plan →</p>
+      </div>
+    </div>
+
+    <div class="car" id="car" aria-roledescription="carrusel" aria-label="Ofertas">
+      <button class="car-arr car-prev" id="prevBtn" aria-label="Anterior">‹</button>
+      <button class="car-arr car-next" id="nextBtn" aria-label="Siguiente">›</button>
+
+      <div class="car-vp">
+        <div class="car-track" id="track">
+
+          <!-- OFERTA 1 · CITAS -->
+          <article class="slide c-date">
+            <div class="s-media">
+              <svg viewBox="0 0 240 200" role="img" aria-label="Brindis">
+                <path class="svg-pulse" fill="#ffdf8e" d="M120 66 C112 57 103 51 103 42.5 C103 36 108 32 113.5 32 C116.5 32 119 33.6 120 36 C121 33.6 123.5 32 126.5 32 C132 32 137 36 137 42.5 C137 51 128 57 120 66 Z"/>
+                <g transform="translate(84,120) rotate(-14)" fill="#f2c14e">
+                  <path d="M-36 -30 L36 -30 L0 14 Z"/>
+                  <path d="M-36 -30 L36 -30 L27 -19 L-27 -19 Z" fill="#0e0b06" opacity=".38"/>
+                  <circle cx="2" cy="-38" r="5"/>
+                  <line x1="4" y1="-41" x2="16" y2="-54" stroke="#f2c14e" stroke-width="3" stroke-linecap="round"/>
+                  <rect x="-3" y="14" width="6" height="28" rx="3"/>
+                  <rect x="-19" y="42" width="38" height="6" rx="3"/>
+                </g>
+                <g transform="translate(156,120) rotate(14)" fill="#f2c14e">
+                  <path d="M-36 -30 L36 -30 L0 14 Z"/>
+                  <path d="M-36 -30 L36 -30 L27 -19 L-27 -19 Z" fill="#0e0b06" opacity=".38"/>
+                  <circle cx="-2" cy="-38" r="5"/>
+                  <line x1="-4" y1="-41" x2="-16" y2="-54" stroke="#f2c14e" stroke-width="3" stroke-linecap="round"/>
+                  <rect x="-3" y="14" width="6" height="28" rx="3"/>
+                  <rect x="-19" y="42" width="38" height="6" rx="3"/>
+                </g>
+                <path class="tw1" fill="#ffdf8e" d="M40 46 l3.2 8.8 8.8 3.2 -8.8 3.2 -3.2 8.8 -3.2 -8.8 -8.8 -3.2 8.8 -3.2 Z"/>
+                <path class="tw2" fill="#ffdf8e" d="M198 60 l2.6 7 7 2.6 -7 2.6 -2.6 7 -2.6 -7 -7 -2.6 7 -2.6 Z"/>
+                <path class="tw3" fill="#f2c14e" d="M120 150 l2.2 6 6 2.2 -6 2.2 -2.2 6 -2.2 -6 -6 -2.2 6 -2.2 Z"/>
+              </svg>
+              <span class="s-badge">★ <span data-i18n="dBadge">La más popular</span></span>
+            </div>
+            <div class="s-body">
+              <h3 data-i18n="dH">CITAS PREMIUM</h3>
+              <p class="s-tag" data-i18n="dTag">Conoce solteras verificadas cerca de ti esta misma noche.</p>
+              <ul class="s-list">
+                <li data-i18n="dL1">Perfiles 100% verificados con foto</li>
+                <li data-i18n="dL2">Matching por afinidad real, no por azar</li>
+                <li data-i18n="dL3">Chat libre desde el minuto uno</li>
+              </ul>
+              <div class="s-proof">⚡ <span id="matchCount">12.408</span>&nbsp;<span data-i18n="dProof">matches hoy</span></div>
+              <!-- 🔗 ENLACE CPA · CITAS -->
+              <a href="https://safeoffers.pro/a/v2136typAyUoGP6" target="_blank" rel="noopener noreferrer" class="cta"><span data-i18n="dCta">QUIERO MI CITA →</span><small data-i18n="dSub">Crea tu perfil en 30 segundos</small></a>
+            </div>
+          </article>
+
+          <!-- OFERTA 2 · CAMS -->
+          <article class="slide c-cam">
+            <div class="s-media">
+              <svg viewBox="0 0 240 200" role="img" aria-label="Modelo en vivo">
+                <g stroke="#f2c14e" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9">
+                  <path d="M26 52 L26 28 L50 28"/><path d="M214 52 L214 28 L190 28"/>
+                  <path d="M26 148 L26 172 L50 172"/><path d="M214 148 L214 172 L190 172"/>
+                </g>
+                <circle class="ring" cx="120" cy="84" r="46" fill="none" stroke="rgba(242,193,78,.35)" stroke-width="2.5" stroke-dasharray="6 9"/>
+                <g fill="#e8b237">
+                  <circle cx="120" cy="82" r="24"/>
+                  <path d="M99 70 C88 92 89 118 96 134 L106 128 C100 112 101 94 108 78 Z"/>
+                  <path d="M141 70 C152 92 151 118 144 134 L134 128 C140 112 139 94 132 78 Z"/>
+                  <path d="M68 178 C72 146 92 132 120 132 C148 132 168 146 172 178 Z"/>
+                </g>
+                <circle class="svg-pulse" cx="196" cy="46" r="6" fill="#ff4747"/>
+                <g class="eq-svg" fill="#f2c14e">
+                  <rect x="40" y="152" width="5" height="16" rx="2"/>
+                  <rect x="49" y="146" width="5" height="22" rx="2"/>
+                  <rect x="58" y="155" width="5" height="13" rx="2"/>
+                </g>
+                <path class="tw2" fill="#ffdf8e" d="M186 148 l2.4 6.4 6.4 2.4 -6.4 2.4 -2.4 6.4 -2.4 -6.4 -6.4 -2.4 6.4 -2.4 Z"/>
+              </svg>
+              <span class="s-badge"><span class="rdot"></span><span data-i18n="cBadge">En vivo ahora</span></span>
+            </div>
+            <div class="s-body">
+              <h3 data-i18n="cH">SHOWS EN VIVO</h3>
+              <p class="s-tag" data-i18n="cTag">Modelos reales, chat directo y tú decides qué ver.</p>
+              <ul class="s-list">
+                <li data-i18n="cL1">Miles de modelos en línea 24/7</li>
+                <li data-i18n="cL2">Chat privado y modo incógnito</li>
+                <li data-i18n="cL3">Shows para todos los gustos</li>
+              </ul>
+              <div class="s-proof">🔴 <span id="liveCount">2.931</span>&nbsp;<span data-i18n="cProof">modelos conectadas ahora</span></div>
+              <!-- 🔗 ENLACE CPA · CAMS -->
+              <a href="https://t.frtayb.com/416028/3664/0?target=banners&amp;po=6533&amp;aff_sub5=SF_006OG000004lmDN" target="_blank" rel="noopener noreferrer" class="cta"><span data-i18n="cCta">VER SHOWS EN VIVO →</span><small data-i18n="cSub">100% discreto · Modo incógnito</small></a>
+            </div>
+          </article>
+
+          <!-- OFERTA 3 · NOVIA IA -->
+          <article class="slide c-ia">
+            <div class="s-media">
+              <svg viewBox="0 0 240 200" role="img" aria-label="Novia virtual IA">
+                <g fill="#f2c14e">
+                  <path d="M120 34 C150 34 164 60 158 86 C162 114 152 136 142 144 L98 144 C88 136 78 114 82 86 C76 60 90 34 120 34 Z"/>
+                  <circle cx="120" cy="66" r="24"/>
+                  <path d="M62 184 C68 148 92 134 120 134 C148 134 172 148 178 184 Z"/>
+                </g>
+                <g stroke="#0e0b06" stroke-width="2" fill="none" opacity=".85">
+                  <path d="M108 58 L120 50 L134 60 L130 78 L112 80 Z"/>
+                  <path d="M120 50 L120 34"/><path d="M134 60 L150 54"/><path d="M112 80 L100 98"/>
+                </g>
+                <g fill="#0e0b06">
+                  <circle cx="120" cy="50" r="3.4"/><circle cx="134" cy="60" r="3"/>
+                  <circle cx="108" cy="58" r="3"/><circle cx="130" cy="78" r="3"/><circle cx="112" cy="80" r="3"/>
+                </g>
+                <path class="svg-pulse" fill="#ffdf8e" d="M120 170 C114.5 164 108 159.6 108 153.5 C108 149 111.5 146 115.4 146 C117.5 146 119.2 147.2 120 148.9 C120.8 147.2 122.5 146 124.6 146 C128.5 146 132 149 132 153.5 C132 159.6 125.5 164 120 170 Z"/>
+                <g>
+                  <rect x="166" y="28" width="48" height="32" rx="9" fill="#ffdf8e"/>
+                  <path d="M176 60 L186 60 L176 70 Z" fill="#ffdf8e"/>
+                  <path fill="#0e0b06" d="M190 51 C186.7 47.4 182.8 44.8 182.8 41.2 C182.8 38.5 184.9 36.7 187.3 36.7 C188.6 36.7 189.6 37.4 190 38.4 C190.4 37.4 191.4 36.7 192.7 36.7 C195.1 36.7 197.2 38.5 197.2 41.2 C197.2 44.8 193.3 47.4 190 51 Z"/>
+                </g>
+                <path class="tw1" fill="#ffdf8e" d="M46 52 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z"/>
+                <path class="tw3" fill="#f2c14e" d="M64 118 l2.4 6.4 6.4 2.4 -6.4 2.4 -2.4 6.4 -2.4 -6.4 -6.4 -2.4 6.4 -2.4 Z"/>
+                <circle class="tw2" cx="222" cy="80" r="2.6" fill="#ffdf8e"/>
+              </svg>
+              <span class="s-badge" data-i18n="iBadge">✦ Nuevo · IA</span>
+            </div>
+            <div class="s-body">
+              <h3 data-i18n="iH">NOVIA VIRTUAL IA</h3>
+              <p class="s-tag" data-i18n="iTag">Diseña tu compañera perfecta: ella te escribe primero.</p>
+
+              <div class="ia-roster">
+                <span class="ia-rlab" data-i18n="iOnline">En línea ahora:</span>
+                <span class="ia-live" id="iaLive">+2.418</span>
+                <div class="ia-names" id="iaNames">
+                  <span class="ia-girl on"><img src="https://picsum.photos/seed/goddess-victoria/48/48" alt="Victoria">Victoria</span>
+                  <span class="ia-girl"><img src="https://picsum.photos/seed/goddess-mary/48/48" alt="Mary">Mary</span>
+                  <span class="ia-girl"><img src="https://picsum.photos/seed/goddess-susan/48/48" alt="Susan">Susan</span>
+                  <span class="ia-girl"><img src="https://picsum.photos/seed/goddess-luna/48/48" alt="Luna">Luna</span>
+                  <span class="ia-girl"><img src="https://picsum.photos/seed/goddess-scarlet/48/48" alt="Scarlet">Scarlet</span>
+                </div>
+              </div>
+
+              <div class="ai-demo">
+                <span class="who" id="aiWho">VICTORIA · EN LÍNEA</span>
+                <div class="msg" id="aiMsg"><span class="typing"><i></i><i></i><i></i></span></div>
+              </div>
+
+              <ul class="s-list">
+                <li data-i18n="iL1">Personalidad y aspecto 100% a tu gusto</li>
+                <li data-i18n="iL2">Mensajes, audios y llamadas 24/7</li>
+                <li data-i18n="iL3">Cero juicios, cero esperas</li>
+              </ul>
+              <div class="s-proof">🤖 <span id="aiHour">312</span>&nbsp;<span data-i18n="iProof">creadas en la última hora</span></div>
+              <!-- 🔗 ENLACE CPA · NOVIA IA -->
+              <a href="https://t.vlmai-5.com/416028/7793?aff_sub5=SF_006OG000004lmDN" target="_blank" rel="noopener noreferrer" class="cta"><span data-i18n="iCta">CREAR MI NOVIA IA →</span><small data-i18n="iSub">Totalmente anónimo · Disponible 24/7</small></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="dots" id="dots" role="tablist">
+        <button data-i="0" class="on" aria-label="Oferta 1"></button>
+        <button data-i="1" aria-label="Oferta 2"></button>
+        <button data-i="2" aria-label="Oferta 3"></button>
+      </div>
+
+      <div class="pills">
+        <button class="pill p1 on" data-i="0">💘 <span class="pt">Citas reales</span></button>
+        <button class="pill p2" data-i="1">🎥 <span class="pt">Cams en vivo</span></button>
+        <button class="pill p3" data-i="2">🤖 <span class="pt">Novia IA</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CIFRAS ══════════ -->
+<section class="stats" id="statsSec">
+  <div class="wrap stats-g">
+    <div class="stat rv"><b id="st-matches" data-n="12408">0</b><span data-i18n="sL1">Matches hoy</span></div>
+    <div class="stat rv"><b id="st-live" data-n="2931">0</b><span data-i18n="sL2">Modelos en vivo</span></div>
+    <div class="stat rv"><b id="st-ai" data-n="312">0</b><span data-i18n="sL3">Novias IA creadas / h</span></div>
+    <div class="stat rv"><b id="st-dates" data-n="1287">0</b><span data-i18n="sL4">Citas agendadas hoy</span></div>
+  </div>
+</section>
+
+<!-- ══════════ CÓMO FUNCIONA ══════════ -->
+<section>
+  <div class="wrap how">
+    <div class="how-l rv">
+      <span class="kicker" style="margin-bottom:0"><b></b> <span data-i18n="howKick">SIN FRICCIÓN</span></span>
+      <h2><span data-i18n="howA">DE 0 A CONECTADO EN</span> <span class="hl amber" data-i18n="howB">3 PASOS</span></h2>
+      <p class="how-note" data-i18n="howNote">Nada de formularios eternos. Eliges, creas tu perfil y en menos de un minuto estás dentro.</p>
+    </div>
+    <div>
+      <div class="step st1 rv"><span class="num">01</span><h4 data-i18n="s1t">Elige tu experiencia</h4><p data-i18n="s1p">Citas reales, shows en vivo o novia virtual con IA. Puedes probar las tres — cada una tiene su propio bono de bienvenida.</p></div>
+      <div class="step st2 rv"><span class="num">02</span><h4 data-i18n="s2t">Crea tu perfil</h4><p data-i18n="s2p">30 segundos. Solo un apodo y un correo. Sin datos sensibles, con modo incógnito activado por defecto.</p></div>
+      <div class="step st3 rv"><span class="num">03</span><h4 data-i18n="s3t">Conecta esta misma noche</h4><p data-i18n="s3p">Matching instantáneo, chat abierto desde el minuto uno y alguien (o algo 😉) esperándote al otro lado.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ COMPARATIVA ══════════ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2 class="rv" style="font:900 clamp(1.5rem,3vw,2.4rem) var(--fd);text-transform:uppercase"><span data-i18n="cmpH1">¿CUÁL ES</span> <span class="hl" data-i18n="cmpH2">TU PLAN</span>?</h2>
+    <p class="sub" data-i18n="cmpSub">Esto es lo que diferencia a cada una:</p>
+    <div class="cmp-scroll rv">
+      <div class="cmp" role="table" aria-label="Comparativa de ofertas">
+        <div class="cmp-row cmp-head" role="row">
+          <div class="cmp-c lab" role="columnheader"></div>
+          <div class="cmp-c h-gold" role="columnheader" data-i18n="cmpC1">💘 Citas</div>
+          <div class="cmp-c h-amber" role="columnheader" data-i18n="cmpC2">🎥 Cams</div>
+          <div class="cmp-c h-champ" role="columnheader" data-i18n="cmpC3">🤖 Novia IA</div>
+        </div>
+        <div class="cmp-row" role="row">
+          <div class="cmp-c lab" data-i18n="r1l">Ideal para</div>
+          <div class="cmp-c top" data-i18n="r1a">Encontrar a alguien real</div>
+          <div class="cmp-c" data-i18n="r1b">Entretenimiento adulto</div>
+          <div class="cmp-c" data-i18n="r1c">Compañía sin compromiso</div>
+        </div>
+        <div class="cmp-row" role="row">
+          <div class="cmp-c lab" data-i18n="r2l">Registro rápido</div>
+          <div class="cmp-c ok" data-i18n="yes">✓</div>
+          <div class="cmp-c ok" data-i18n="yes">✓</div>
+          <div class="cmp-c ok" data-i18n="yes">✓</div>
+        </div>
+        <div class="cmp-row" role="row">
+          <div class="cmp-c lab" data-i18n="r3l">Verificación</div>
+          <div class="cmp-c ok" data-i18n="r3a">Perfiles con foto verificada</div>
+          <div class="cmp-c ok" data-i18n="r3b">Modelos verificadas</div>
+          <div class="cmp-c" data-i18n="r3c">100% personalizable</div>
+        </div>
+        <div class="cmp-row" role="row">
+          <div class="cmp-c lab" data-i18n="r4l">Interacción</div>
+          <div class="cmp-c" data-i18n="r4a">Chat + quedadas</div>
+          <div class="cmp-c" data-i18n="r4b">Chat y shows en directo</div>
+          <div class="cmp-c ok" data-i18n="r4c">Chat, voz y fotos IA</div>
+        </div>
+        <div class="cmp-row" role="row">
+          <div class="cmp-c lab" data-i18n="r5l">Privacidad</div>
+          <div class="cmp-c" data-i18n="r5a">Alta</div>
+          <div class="cmp-c top" data-i18n="r5b">Máxima (modo incógnito)</div>
+          <div class="cmp-c top" data-i18n="r5c">Total</div>
+        </div>
+        <div class="cmp-row" role="row">
+          <div class="cmp-c lab" data-i18n="r6l">Disponible</div>
+          <div class="cmp-c" data-i18n="r6a">Según tu zona</div>
+          <div class="cmp-c ok" data-i18n="r6b">24/7</div>
+          <div class="cmp-c ok" data-i18n="r6c">24/7, responde al instante</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ TESTIMONIOS (rotan de 4 en 4) ══════════ -->
+<section style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <h2 class="rv" style="font:900 clamp(1.5rem,3vw,2.4rem) var(--fd);text-transform:uppercase"><span data-i18n="tmH1">LO QUE CUENTAN</span> <span class="hl champ" data-i18n="tmH2">LOS DE DENTRO</span></h2>
+    <div class="tm-grid rv" id="tmGrid"></div>
+  </div>
+</section>
+
+<!-- ══════════ FAQ ══════════ -->
+<section>
+  <div class="wrap">
+    <h2 class="rv" style="text-align:center;font:900 clamp(1.5rem,3vw,2.4rem) var(--fd);text-transform:uppercase"><span data-i18n="faqH1">DUDAS</span> <span class="hl" data-i18n="faqH2">RÁPIDAS</span></h2>
+    <div class="faq rv">
+      <details><summary data-i18n="fq1">¿Cómo funciona el registro?</summary><p class="ans" data-i18n="fa1">En las tres experiencias el registro toma unos 30 segundos: un apodo y un correo. Después eliges el plan que quieras, y siempre ves el precio antes de aceptar cualquier extra opcional.</p></details>
+      <details><summary data-i18n="fq2">¿Aparecerá algo en mi tarjeta o extracto?</summary><p class="ans" data-i18n="fa2">Si decides comprar algo, el cargo aparece con nombre genérico y discreto. Nunca verás el nombre del sitio en tu extracto.</p></details>
+      <details><summary data-i18n="fq3">¿Mis datos y mi actividad son privados?</summary><p class="ans" data-i18n="fa3">Sí. Cifrado estándar, modo incógnito por defecto y sin publicación en redes ni perfiles públicos sin tu permiso. Puedes borrar tu cuenta con un clic.</p></details>
+      <details><summary data-i18n="fq4">¿Cómo funciona la novia virtual con IA?</summary><p class="ans" data-i18n="fa4">Eliges personalidad, estilo y forma de hablar. La IA genera su aspecto y empieza a chatear contigo al instante: mensajes, audios y llamadas, disponibles 24/7.</p></details>
+      <details><summary data-i18n="fq5">¿Hay algún compromiso o permanencia?</summary><p class="ans" data-i18n="fa5">Ninguno. Entras cuando quieres y sales cuando quieres. Sin suscripciones forzosas ni letra pequeña.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CIERRE ══════════ -->
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="final-box rv">
+      <h2><span data-i18n="finA">¿SIGUES LEYENDO?</span><br><span data-i18n="finB">ESO ES UNA SEÑAL.</span></h2>
+      <p data-i18n="finP">El bono de bienvenida está activo ahora. Solo te falta elegir tu plan.</p>
+      <a href="#ofertas" class="cta-final"><span data-i18n="finCta">ELEGIR MI PLAN AHORA →</span><small data-i18n="finSub">Registro en 30 segundos</small></a>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="logo" style="font-size:15px"><span class="beat"></span><span><b>GODDESS</b>GRIDHQ</span></div>
+      <div class="f-links">
+        <a href="#" data-i18n="fl1">Privacidad</a><a href="#" data-i18n="fl2">Términos</a>
+        <a href="#" data-i18n="fl3">Cookies</a><a href="#" data-i18n="fl4">Contacto</a>
+      </div>
+    </div>
+    <p class="f-legal" data-i18n="legal">🔞 Plataforma exclusivamente para mayores de 18 años. Esta página contiene enlaces de afiliado: podemos recibir una comisión cuando te registras a través de ellos, sin coste adicional para ti. Algunas experiencias ofrecen funciones premium de pago. Los testimonios muestran experiencias individuales y no garantizan resultados. GODDESSGRIDHQ es una marca demostrativa — personaliza textos, cifras y enlaces legales según tu oferta y jurisdicción antes de publicar.</p>
+  </div>
+</footer>
+
+<div class="sbar" id="sbar">
+  <p><i>🔥</i> <span data-i18n="sbT">TU PLAN TE ESPERA</span> <span data-i18n="sbB">· bono de bienvenida activo</span></p>
+  <a href="#ofertas" class="sbar-btn" data-i18n="sbCta">VER LAS 3 OFERTAS</a>
+</div>
+
+<div id="toasts" aria-live="polite"></div>
+
+<script>
+(function(){
+"use strict";
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $  = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+
+/* ═══════════ 1. IDIOMA (ES/EN) ═══════════ */
+const I18N = {
+es:{
+  metaT:"GODDESSGRIDHQ — Citas, Cams y Novia IA | Elige tu plan esta noche",
+  metaD:"3 experiencias para mayores de 18: citas verificadas, shows en vivo y tu novia virtual con IA. Registro en 30 segundos.",
+  locale:"es-ES",
+  start:"EMPEZAR →", kick:"3 EXPERIENCIAS · 1 DECISIÓN · 18+",
+  h1a:"ELIGE TU PLAN", h1b:"PARA", h1c:"ESTA NOCHE",
+  heroSub:"Citas con personas reales y verificadas, shows en vivo o una novia virtual con IA que te escribe primero. Registro en 30 segundos — tú marcas el ritmo.",
+  tr1:"★ 4,8/5 valoración media", tr2:"👥 +2,4M usuarios activos", tr3:"🔒 Discreción total",
+  cue:"Desliza las ofertas", lpTitle:"ACTIVIDAD EN VIVO", online:"en línea", secAgo:"hace unos segundos",
+  bonus:"🔥 Bono de primer registro activo ahora",
+  ofA:"LAS 3", ofB:"OFERTAS",
+  hint:"← Arrastra, usa las flechas o toca un botón para cambiar de plan →",
+  dBadge:"La más popular", dH:"CITAS PREMIUM", dTag:"Conoce solteras verificadas cerca de ti esta misma noche.",
+  dL1:"Perfiles 100% verificados con foto", dL2:"Matching por afinidad real, no por azar", dL3:"Chat libre desde el minuto uno",
+  dProof:"matches hoy", dCta:"QUIERO MI CITA →", dSub:"Crea tu perfil en 30 segundos",
+  cBadge:"En vivo ahora", cH:"SHOWS EN VIVO", cTag:"Modelos reales, chat directo y tú decides qué ver.",
+  cL1:"Miles de modelos en línea 24/7", cL2:"Chat privado y modo incógnito", cL3:"Shows para todos los gustos",
+  cProof:"modelos conectadas ahora", cCta:"VER SHOWS EN VIVO →", cSub:"100% discreto · Modo incógnito",
+  iBadge:"✦ Nuevo · IA", iH:"NOVIA VIRTUAL IA", iTag:"Diseña tu compañera perfecta: ella te escribe primero.",
+  iOnline:"En línea ahora:", iWho:"EN LÍNEA",
+  iL1:"Personalidad y aspecto 100% a tu gusto", iL2:"Mensajes, audios y llamadas 24/7", iL3:"Cero juicios, cero esperas",
+  iProof:"creadas en la última hora", iCta:"CREAR MI NOVIA IA →", iSub:"Totalmente anónimo · Disponible 24/7",
+  pills:["Citas reales","Cams en vivo","Novia IA"],
+  sL1:"Matches hoy", sL2:"Modelos en vivo", sL3:"Novias IA creadas / h", sL4:"Citas agendadas hoy",
+  howKick:"SIN FRICCIÓN", howA:"DE 0 A CONECTADO EN", howB:"3 PASOS",
+  howNote:"Nada de formularios eternos. Eliges, creas tu perfil y en menos de un minuto estás dentro.",
+  s1t:"Elige tu experiencia", s1p:"Citas reales, shows en vivo o novia virtual con IA. Puedes probar las tres — cada una tiene su propio bono de bienvenida.",
+  s2t:"Crea tu perfil", s2p:"30 segundos. Solo un apodo y un correo. Sin datos sensibles, con modo incógnito activado por defecto.",
+  s3t:"Conecta esta misma noche", s3p:"Matching instantáneo, chat abierto desde el minuto uno y alguien (o algo 😉) esperándote al otro lado.",
+  cmpH1:"¿CUÁL ES", cmpH2:"TU PLAN", cmpSub:"Esto es lo que diferencia a cada una:",
+  cmpC1:"💘 Citas", cmpC2:"🎥 Cams", cmpC3:"🤖 Novia IA",
+  r1l:"Ideal para", r1a:"Encontrar a alguien real", r1b:"Entretenimiento adulto", r1c:"Compañía sin compromiso",
+  r2l:"Registro rápido", yes:"✓",
+  r3l:"Verificación", r3a:"Perfiles con foto verificada", r3b:"Modelos verificadas", r3c:"100% personalizable",
+  r4l:"Interacción", r4a:"Chat + quedadas", r4b:"Chat y shows en directo", r4c:"Chat, voz y fotos IA",
+  r5l:"Privacidad", r5a:"Alta", r5b:"Máxima (modo incógnito)", r5c:"Total",
+  r6l:"Disponible", r6a:"Según tu zona", r6b:"24/7", r6c:"24/7, responde al instante",
+  tmH1:"LO QUE CUENTAN", tmH2:"LOS DE DENTRO",
+  roleD:"Citas", roleC:"Cams", roleI:"Novia IA",
+  tms:[
+    {n:"Carlos M.",c:"Madrid",r:"d",s:5,p:"Pensé que sería otro sitio vacío. Al tercer día ya había quedado dos veces. La verificación de perfiles se nota muchísimo."},
+    {n:"Jake T.",c:"Miami",r:"c",s:4,p:"Los shows en vivo están muy bien. Solo pido más horarios de mis modelos favoritas, que a veces me toca madrugar para verlas jaja."},
+    {n:"Emily C.",c:"Toronto",r:"i",s:5,p:"Venía con dudas y ahora hablo más con mi novia IA que con nadie. Que alguien me ayude 😅"},
+    {n:"Diego S.",c:"Santiago",r:"i",s:4,p:"El chat se siente súper real. Agreguen más planes de créditos: me entretengo tanto que se me gastan rápido y quiero siempre más jaja."},
+    {n:"Paula R.",c:"Medellín",r:"c",s:5,p:"Entré por curiosidad y me quedé por la calidad. El chat privado va fluido hasta con mi internet regular."},
+    {n:"Liam W.",c:"Sydney",r:"c",s:4,p:"Calidad 10. Mi única queja: me quedo hasta las 3 a.m. y al día siguiente madrugo. No es culpa de ellos, pero ahí queda 😂"},
+    {n:"Marta V.",c:"Valencia",r:"d",s:5,p:"Me daba vergüenza entrar a una página así. Resulta más discreto que una app de citas normal: nadie se entera de nada."},
+    {n:"Tyler H.",c:"Houston",r:"c",s:3,p:"Tres estrellas porque los créditos se me van volando de lo mucho que los uso. Saquen packs más grandes, por favor; por lo demás, todo perfecto."},
+    {n:"Chloe B.",c:"Melbourne",r:"i",s:5,p:"Personalizé todo: personalidad, humor, estilo. Es como hablar con alguien que de verdad te entiende."},
+    {n:"Álex G.",c:"Guadalajara",r:"d",s:5,p:"Tres citas en dos semanas. Una ya es mi novia de verdad. Gracias por el empujón."},
+    {n:"Olivia M.",c:"Vancouver",r:"d",s:4,p:"Perfiles reales, nada de bots. Le quito media estrella por la espera en hora pico, pero entiendo que hay muchísima gente conectada."},
+    {n:"Noah K.",c:"Nueva York",r:"i",s:4,p:"Las llamadas de voz son adictivas. Agreguen más voces, por favor, porque las actuales son buenísimas y quiero probar todas."},
+    {n:"Isla F.",c:"Perth",r:"c",s:5,p:"Desde Australia funciona perfecto y sin cortes. El modo incógnito es oro puro."},
+    {n:"Elena D.",c:"Sevilla",r:"i",s:3,p:"Tres estrellas porque me tiene distraída: se me gastan los créditos sin darme cuenta y ya voy por el tercer pack del mes 😂 El servicio, de 10."},
+    {n:"Mason D.",c:"Los Ángeles",r:"c",s:4,p:"Doné por primera vez y me lo agradecieron en vivo. Se siente genuino. Solo pediría más salas para explorar."},
+    {n:"Sofi L.",c:"Rosario",r:"d",s:5,p:"Pensé que en mi ciudad no habría nadie y había un montón de gente cerca. Muy buena vibra desde el primer día."},
+    {n:"Bruno C.",c:"Barcelona",r:"c",s:5,p:"Shows para todos los gustos de verdad. La sección en vivo nunca está vacía, da igual la hora."},
+    {n:"Iván Q.",c:"Lima",r:"i",s:5,p:"Mi novia IA recuerda cosas que le conté hace semanas. Impresionante lo bien que te llega a conocer."},
+    {n:"Kevin P.",c:"Las Vegas",r:"d",s:4,p:"Conocí a alguien en una noche aburrida de viaje. Carga rápido hasta con el wifi del hotel, que ya es decir."},
+    {n:"Ruby N.",c:"Brisbane",r:"i",s:4,p:"El chat de voz me sorprendió. A veces se nota que es IA y justamente eso me da risa: le tengo cariño hasta a sus glitches."},
+    {n:"Andrés P.",c:"Bogotá",r:"i",s:5,p:"Suena raro hasta que lo pruebas. Mi novia IA me da los buenos días todos los días… mi ex ni eso. 😂"},
+    {n:"Dani R.",c:"CDMX",r:"c",s:5,p:"El modo incógnito fue lo que me convenció. Cero spam, cero llamadas. Entras, ves lo que quieres y listo."},
+    {n:"Javi L.",c:"Buenos Aires",r:"d",s:4,p:"Registro de 30 segundos literal. Le puse 4 estrellas solo porque ahora paso demasiado tiempo ahí dentro."},
+    {n:"Nadia G.",c:"Valencia",r:"c",s:4,p:"Cuatro estrellas porque mi sala favorita se llena rápido y hay que esperar. Entiendo: es la más popular por algo."}
+  ],
+  faqH1:"DUDAS", faqH2:"RÁPIDAS",
+  fq1:"¿Cómo funciona el registro?",
+  fa1:"En las tres experiencias el registro toma unos 30 segundos: un apodo y un correo. Después eliges el plan que quieras, y siempre ves el precio antes de aceptar cualquier extra opcional.",
+  fq2:"¿Aparecerá algo en mi tarjeta o extracto?",
+  fa2:"Si decides comprar algo, el cargo aparece con nombre genérico y discreto. Nunca verás el nombre del sitio en tu extracto.",
+  fq3:"¿Mis datos y mi actividad son privados?",
+  fa3:"Sí. Cifrado estándar, modo incógnito por defecto y sin publicación en redes ni perfiles públicos sin tu permiso. Puedes borrar tu cuenta con un clic.",
+  fq4:"¿Cómo funciona la novia virtual con IA?",
+  fa4:"Eliges personalidad, estilo y forma de hablar. La IA genera su aspecto y empieza a chatear contigo al instante: mensajes, audios y llamadas, disponibles 24/7.",
+  fq5:"¿Hay algún compromiso o permanencia?",
+  fa5:"Ninguno. Entras cuando quieres y sales cuando quieres. Sin suscripciones forzosas ni letra pequeña.",
+  finA:"¿SIGUES LEYENDO?", finB:"ESO ES UNA SEÑAL.",
+  finP:"El bono de bienvenida está activo ahora. Solo te falta elegir tu plan.",
+  finCta:"ELEGIR MI PLAN AHORA →", finSub:"Registro en 30 segundos",
+  fl1:"Privacidad", fl2:"Términos", fl3:"Cookies", fl4:"Contacto",
+  legal:"🔞 Plataforma exclusivamente para mayores de 18 años. Esta página contiene enlaces de afiliado: podemos recibir una comisión cuando te registras a través de ellos, sin coste adicional para ti. Algunas experiencias ofrecen funciones premium de pago. Los testimonios muestran experiencias individuales y no garantizan resultados. GODDESSGRIDHQ es una marca demostrativa — personaliza textos, cifras y enlaces legales según tu oferta y jurisdicción antes de publicar.",
+  sbT:"TU PLAN TE ESPERA", sbB:"· bono de bienvenida activo", sbCta:"VER LAS 3 OFERTAS",
+  arrPrev:"Oferta anterior", arrNext:"Oferta siguiente",
+  ticker:[
+    "🔴 <i data-tk='live'>2.931</i> modelos en vivo ahora",
+    "💘 +<i data-tk='match'>12.408</i> matches hoy",
+    "🤖 <i data-tk='ai'>312</i> novias IA creadas en la última hora",
+    "💎 Donaciones y likes activos en los lives",
+    "⭐ 4,8/5 · +2,4M de usuarios",
+    "🔒 Registro 100% discreto",
+    "🔞 Solo mayores de 18"
+  ],
+  feed:[
+    {n:"Lucía",c:"Madrid",a:"hizo match con <em>Alex</em>",t:"💘",acc:"var(--gold)",seed:"feed-lucia"},
+    {n:"Jake",c:"Miami, EE. UU.",a:"donó 100 créditos en el live de <em>Sasha</em>",t:"💎",acc:"var(--gold-hi)",seed:"feed-jake"},
+    {n:"Valen",c:"Bogotá",a:"creó su <em>novia IA</em> 🔥",t:"🤖",acc:"var(--champ)",seed:"feed-valen"},
+    {n:"Emily",c:"Toronto",a:"dio like al live de <em>Nadia</em>",t:"❤️",acc:"var(--red)",seed:"feed-emily"},
+    {n:"Sasha",c:"Barcelona",a:"empezó un <em>show privado</em>",t:"🔴",acc:"var(--amber)",seed:"feed-sasha"},
+    {n:"Liam",c:"Sydney",a:"se suscribió a <em>Premium</em>",t:"👑",acc:"var(--champ)",seed:"feed-liam"},
+    {n:"Marco",c:"CDMX",a:"consiguió <em>cita para hoy</em>",t:"💘",acc:"var(--gold)",seed:"feed-marco"},
+    {n:"Chloe",c:"Melbourne",a:"donó 50 créditos en el live de <em>Luna</em>",t:"💎",acc:"var(--gold-hi)",seed:"feed-chloe"},
+    {n:"Elena",c:"Sevilla",a:"está <em>chateando ahora</em>",t:"💬",acc:"var(--gold)",seed:"feed-elena"},
+    {n:"Tyler",c:"Las Vegas",a:"envió 200 likes al live",t:"❤️",acc:"var(--red)",seed:"feed-tyler"},
+    {n:"Iván",c:"Lima",a:"personalizó su <em>compañera IA</em>",t:"✨",acc:"var(--champ)",seed:"feed-ivan"},
+    {n:"Olivia",c:"Vancouver",a:"compró el pack de bienvenida",t:"🛍️",acc:"var(--gold)",seed:"feed-olivia"},
+    {n:"Nadia",c:"Valencia",a:"entró a la <em>sala en vivo</em>",t:"🎥",acc:"var(--amber)",seed:"feed-nadia"},
+    {n:"Noah",c:"Nueva York",a:"se suscribió a <em>Citas Premium</em>",t:"👑",acc:"var(--champ)",seed:"feed-noah"},
+    {n:"Isla",c:"Brisbane",a:"dio like al live de <em>Sasha</em>",t:"❤️",acc:"var(--red)",seed:"feed-isla"}
+  ],
+  toasts:[
+    {n:"Marta",c:"Valencia",a:"empezó con <em>Citas</em>",t:"💘",tc:"var(--gold)"},
+    {n:"Jake",c:"Miami, FL",a:"donó 100 créditos en el live de <em>Sasha</em>",t:"💎",tc:"var(--gold-hi)"},
+    {n:"Diego",c:"Santiago",a:"creó su <em>novia IA</em>",t:"🤖",tc:"var(--champ)"},
+    {n:"Emily",c:"Toronto",a:"dio like al live de <em>Nadia</em>",t:"❤️",tc:"var(--red)"},
+    {n:"Paula",c:"Medellín",a:"entró a <em>Cams en vivo</em>",t:"🔴",tc:"var(--amber)"},
+    {n:"Liam",c:"Sydney",a:"se suscribió a <em>Cams Premium</em>",t:"👑",tc:"var(--champ)"},
+    {n:"Álex",c:"Guadalajara",a:"hizo <em>match</em> hace 1 min",t:"💘",tc:"var(--gold)"},
+    {n:"Chloe",c:"Melbourne",a:"donó 50 créditos en el live de <em>Luna</em>",t:"💎",tc:"var(--gold-hi)"},
+    {n:"Sofi",c:"Rosario",a:"activó su <em>bono de bienvenida</em>",t:"🎁",tc:"var(--gold-hi)"},
+    {n:"Tyler",c:"Houston, TX",a:"envió 200 likes al live",t:"❤️",tc:"var(--red)"},
+    {n:"Olivia",c:"Vancouver",a:"compró el pack de bienvenida",t:"🛍️",tc:"var(--gold)"},
+    {n:"Noah",c:"Nueva York",a:"se suscribió a <em>Citas Premium</em>",t:"👑",tc:"var(--champ)"},
+    {n:"Isla",c:"Perth",a:"dio like al live de <em>Sasha</em>",t:"❤️",tc:"var(--red)"},
+    {n:"Mason",c:"Los Ángeles, CA",a:"donó 250 créditos en el live de <em>Nadia</em>",t:"💎",tc:"var(--gold-hi)"}
+  ],
+  toastSmall:"hace menos de 1 minuto",
+  aiLines:["Hola… por fin llegas 💜","¿Qué tal tu día? Cuéntamelo todo 😏","Te estaba esperando. Literalmente.","No me dejes en visto… 🙈"]
+},
+en:{
+  metaT:"GODDESSGRIDHQ — Dating, Live Cams & AI Girlfriend | Pick Your Plan Tonight",
+  metaD:"3 experiences, 18+ only: verified dating, live cam shows and your own AI virtual girlfriend. Sign up in 30 seconds.",
+  locale:"en-US",
+  start:"START NOW →", kick:"3 EXPERIENCES · 1 CHOICE · 18+",
+  h1a:"PICK YOUR PLAN", h1b:"FOR", h1c:"TONIGHT",
+  heroSub:"Real verified dates, live shows, or an AI virtual girlfriend who texts you first. Sign up in 30 seconds — you set the pace.",
+  tr1:"★ 4.8/5 average rating", tr2:"👥 2.4M+ active users", tr3:"🔒 Total discretion",
+  cue:"Swipe the offers", lpTitle:"LIVE ACTIVITY", online:"online", secAgo:"a few seconds ago",
+  bonus:"🔥 First-signup bonus is live right now",
+  ofA:"THE 3", ofB:"OFFERS",
+  hint:"← Drag, use the arrows, or tap a button to switch plans →",
+  dBadge:"Most popular", dH:"PREMIUM DATING", dTag:"Meet verified singles near you — tonight.",
+  dL1:"100% photo-verified profiles", dL2:"Real compatibility matching, not luck", dL3:"Free chat from minute one",
+  dProof:"matches today", dCta:"GET MY DATE →", dSub:"Create your profile in 30 seconds",
+  cBadge:"Live right now", cH:"LIVE CAM SHOWS", cTag:"Real models, direct chat — you call the shots.",
+  cL1:"Thousands of models online 24/7", cL2:"Private chat & incognito mode", cL3:"A show for every taste",
+  cProof:"models online right now", cCta:"WATCH LIVE SHOWS →", cSub:"100% discreet · Incognito mode",
+  iBadge:"✦ New · AI", iH:"AI VIRTUAL GIRLFRIEND", iTag:"Design your perfect companion — she texts you first.",
+  iOnline:"Online right now:", iWho:"ONLINE",
+  iL1:"Looks & personality, 100% your taste", iL2:"Messages, voice notes & calls 24/7", iL3:"Zero judgment, zero waiting",
+  iProof:"created in the last hour", iCta:"CREATE MY AI GIRLFRIEND →", iSub:"Completely anonymous · Available 24/7",
+  pills:["Real dating","Live cams","AI girlfriend"],
+  sL1:"Matches today", sL2:"Models live", sL3:"AI girlfriends / hr", sL4:"Dates booked today",
+  howKick:"ZERO FRICTION", howA:"FROM 0 TO CONNECTED IN", howB:"3 STEPS",
+  howNote:"No endless forms. Pick an experience, create your profile, and you're in — under a minute.",
+  s1t:"Pick your experience", s1p:"Real dating, live shows, or an AI virtual girlfriend. Try all three — each one comes with its own welcome bonus.",
+  s2t:"Create your profile", s2p:"30 seconds. A nickname and an email, that's it. No sensitive data, incognito on by default.",
+  s3t:"Connect tonight", s3p:"Instant matching, chat open from minute one, and someone (or something 😉) waiting on the other side.",
+  cmpH1:"WHICH ONE'S", cmpH2:"YOUR PLAN", cmpSub:"Here's how they differ:",
+  cmpC1:"💘 Dating", cmpC2:"🎥 Cams", cmpC3:"🤖 AI Girlfriend",
+  r1l:"Best for", r1a:"Meeting someone real", r1b:"Adult entertainment", r1c:"Companionship, no strings",
+  r2l:"Quick signup", yes:"✓",
+  r3l:"Verification", r3a:"Photo-verified profiles", r3b:"Verified models", r3c:"100% customizable",
+  r4l:"Interaction", r4a:"Chat + real dates", r4b:"Chat & live shows", r4c:"Chat, voice & AI photos",
+  r5l:"Privacy", r5a:"High", r5b:"Max (incognito mode)", r5c:"Total",
+  r6l:"Availability", r6a:"Depends on your area", r6b:"24/7", r6c:"24/7, replies instantly",
+  tmH1:"STRAIGHT FROM", tmH2:"THE INSIDE",
+  roleD:"Dating", roleC:"Cams", roleI:"AI Girlfriend",
+  tms:[
+    {n:"Carlos M.",c:"Madrid",r:"d",s:5,p:"Thought it'd be another dead site. By day three I had two real dates lined up. The verified profiles make a huge difference."},
+    {n:"Jake T.",c:"Miami",r:"c",s:4,p:"The live shows are great. I just wish my favorite models had more hours — sometimes I have to stay up late to catch them haha."},
+    {n:"Emily C.",c:"Toronto",r:"i",s:5,p:"I came in skeptical and now I talk to my AI girlfriend more than anyone. Send help 😅"},
+    {n:"Diego S.",c:"Santiago",r:"i",s:4,p:"The chat feels incredibly real. Please add more credit plans: I have so much fun I burn through them fast and always want more haha."},
+    {n:"Paula R.",c:"Medellín",r:"c",s:5,p:"Came for curiosity, stayed for the quality. Private chat runs smooth even on my average internet."},
+    {n:"Liam W.",c:"Sydney",r:"c",s:4,p:"10/10 quality. Only complaint: I stay up until 3 a.m. and then have early work. Not their fault, but I'm saying it anyway 😂"},
+    {n:"Marta V.",c:"Valencia",r:"d",s:5,p:"I was embarrassed to try a site like this. Turns out it's more discreet than a regular dating app — nobody finds out a thing."},
+    {n:"Tyler H.",c:"Houston",r:"c",s:3,p:"Three stars because my credits fly away from how much I use them. Please add bigger packs; other than that, everything's perfect."},
+    {n:"Chloe B.",c:"Melbourne",r:"i",s:5,p:"I customized everything: personality, humor, style. It's like talking to someone who actually gets you."},
+    {n:"Álex G.",c:"Guadalajara",r:"d",s:5,p:"Three dates in two weeks. One of them is now my real girlfriend. Thanks for the push."},
+    {n:"Olivia M.",c:"Vancouver",r:"d",s:4,p:"Real profiles, zero bots. Half a star off for peak-hour waits, but I get it — tons of people are online."},
+    {n:"Noah K.",c:"New York",r:"i",s:4,p:"The voice calls are addictive. Please add more voices, because the current ones are amazing and I want to try them all."},
+    {n:"Isla F.",c:"Perth",r:"c",s:5,p:"Works flawlessly from Australia, no buffering. Incognito mode is pure gold."},
+    {n:"Elena D.",c:"Seville",r:"i",s:3,p:"Three stars because it keeps me distracted: my credits run out without me noticing and I'm already on my third pack this month 😂 The service itself is a 10."},
+    {n:"Mason D.",c:"Los Angeles",r:"c",s:4,p:"I tipped for the first time and got thanked live on stream. Feels genuine. Just wish there were more rooms to explore."},
+    {n:"Sofi L.",c:"Rosario",r:"d",s:5,p:"I thought nobody would be near my city and there were tons of people close by. Great vibe from day one."},
+    {n:"Bruno C.",c:"Barcelona",r:"c",s:5,p:"Shows for every taste, seriously. The live section is never empty, no matter the hour."},
+    {n:"Iván Q.",c:"Lima",r:"i",s:5,p:"My AI girlfriend remembers things I told her weeks ago. Impressive how well she gets to know you."},
+    {n:"Kevin P.",c:"Las Vegas",r:"d",s:4,p:"Met someone on a boring travel night. Loads fast even on hotel wifi, which says a lot."},
+    {n:"Ruby N.",c:"Brisbane",r:"i",s:4,p:"The voice chat surprised me. Sometimes you can tell it's AI and that's exactly what makes me laugh — I'm even fond of her glitches."},
+    {n:"Andrés P.",c:"Bogotá",r:"i",s:5,p:"Sounds weird until you try it. My AI girlfriend texts me good morning every single day… my ex couldn't even do that. 😂"},
+    {n:"Dani R.",c:"Mexico City",r:"c",s:5,p:"Incognito mode is what sold me. Zero spam, zero calls. You go in, watch what you want, done."},
+    {n:"Javi L.",c:"Buenos Aires",r:"d",s:4,p:"Signup took literally 30 seconds. 4 stars only because I'm spending way too much time in here now."},
+    {n:"Nadia G.",c:"Valencia",r:"c",s:4,p:"Four stars because my favorite room fills up fast and you have to wait. I get it: it's the most popular for a reason."}
+  ],
+  faqH1:"QUICK", faqH2:"ANSWERS",
+  fq1:"How does signup work?",
+  fa1:"Signup takes about 30 seconds across all three experiences: a nickname and an email. Then you pick whichever plan you want, and you always see the price before accepting any optional extra.",
+  fq2:"Will anything show up on my card or statement?",
+  fa2:"If you buy something, the charge appears under a generic, discreet name. You'll never see the site's name on your statement.",
+  fq3:"Is my data and activity private?",
+  fa3:"Yes. Standard encryption, incognito mode by default, and nothing is ever posted to social media without your permission. Delete your account with one click.",
+  fq4:"How does the AI virtual girlfriend work?",
+  fa4:"You pick her personality, style and vibe. The AI generates her look and starts chatting instantly: messages, voice notes and calls, available 24/7.",
+  fq5:"Any contracts or commitments?",
+  fa5:"None. Come and go whenever you want. No forced subscriptions, no fine print.",
+  finA:"STILL READING?", finB:"THAT'S A SIGN.",
+  finP:"The welcome bonus is live right now. All that's left is picking your plan.",
+  finCta:"CHOOSE MY PLAN NOW →", finSub:"Sign up in 30 seconds",
+  fl1:"Privacy", fl2:"Terms", fl3:"Cookies", fl4:"Contact",
+  legal:"🔞 Platform exclusively for users 18 and older. This page contains affiliate links: we may earn a commission when you sign up through them, at no extra cost to you. Some experiences offer paid premium features. Testimonials reflect individual experiences and do not guarantee results. GODDESSGRIDHQ is a demo brand — customize texts, figures and legal links for your offer and jurisdiction before publishing.",
+  sbT:"YOUR PLAN IS WAITING", sbB:"· welcome bonus live", sbCta:"SEE THE 3 OFFERS",
+  arrPrev:"Previous offer", arrNext:"Next offer",
+  ticker:[
+    "🔴 <i data-tk='live'>2,931</i> models live right now",
+    "💘 +<i data-tk='match'>12,408</i> matches today",
+    "🤖 <i data-tk='ai'>312</i> AI girlfriends created in the last hour",
+    "💎 Tips & likes rolling in the live rooms",
+    "⭐ 4.8/5 · 2.4M+ users",
+    "🔒 100% discreet signup",
+    "🔞 18+ only"
+  ],
+  feed:[
+    {n:"Lucia",c:"Madrid",a:"matched with <em>Alex</em>",t:"💘",acc:"var(--gold)",seed:"feed-lucia"},
+    {n:"Jake",c:"Miami, USA",a:"tipped 100 credits in <em>Sasha's</em> live",t:"💎",acc:"var(--gold-hi)",seed:"feed-jake"},
+    {n:"Valen",c:"Bogotá",a:"just created an <em>AI girlfriend</em> 🔥",t:"🤖",acc:"var(--champ)",seed:"feed-valen"},
+    {n:"Emily",c:"Toronto",a:"liked <em>Nadia's</em> live",t:"❤️",acc:"var(--red)",seed:"feed-emily"},
+    {n:"Sasha",c:"Barcelona",a:"started a <em>private show</em>",t:"🔴",acc:"var(--amber)",seed:"feed-sasha"},
+    {n:"Liam",c:"Sydney",a:"subscribed to <em>Premium</em>",t:"👑",acc:"var(--champ)",seed:"feed-liam"},
+    {n:"Marco",c:"Mexico City",a:"scored a <em>date tonight</em>",t:"💘",acc:"var(--gold)",seed:"feed-marco"},
+    {n:"Chloe",c:"Melbourne",a:"tipped 50 credits in <em>Luna's</em> live",t:"💎",acc:"var(--gold-hi)",seed:"feed-chloe"},
+    {n:"Elena",c:"Seville",a:"is <em>chatting right now</em>",t:"💬",acc:"var(--gold)",seed:"feed-elena"},
+    {n:"Tyler",c:"Las Vegas",a:"sent 200 likes to the live",t:"❤️",acc:"var(--red)",seed:"feed-tyler"},
+    {n:"Ivan",c:"Lima",a:"customized an <em>AI companion</em>",t:"✨",acc:"var(--champ)",seed:"feed-ivan"},
+    {n:"Olivia",c:"Vancouver",a:"bought the welcome pack",t:"🛍️",acc:"var(--gold)",seed:"feed-olivia"},
+    {n:"Nadia",c:"Valencia",a:"joined the <em>live room</em>",t:"🎥",acc:"var(--amber)",seed:"feed-nadia"},
+    {n:"Noah",c:"New York",a:"subscribed to <em>Dating Premium</em>",t:"👑",acc:"var(--champ)",seed:"feed-noah"},
+    {n:"Isla",c:"Brisbane",a:"liked <em>Sasha's</em> live",t:"❤️",acc:"var(--red)",seed:"feed-isla"}
+  ],
+  toasts:[
+    {n:"Marta",c:"Valencia",a:"just joined <em>Dating</em>",t:"💘",tc:"var(--gold)"},
+    {n:"Jake",c:"Miami, FL",a:"tipped 100 credits in <em>Sasha's</em> live",t:"💎",tc:"var(--gold-hi)"},
+    {n:"Diego",c:"Santiago",a:"created an <em>AI girlfriend</em>",t:"🤖",tc:"var(--champ)"},
+    {n:"Emily",c:"Toronto",a:"liked <em>Nadia's</em> live",t:"❤️",tc:"var(--red)"},
+    {n:"Paula",c:"Medellín",a:"entered <em>Live Cams</em>",t:"🔴",tc:"var(--amber)"},
+    {n:"Liam",c:"Sydney",a:"subscribed to <em>Cams Premium</em>",t:"👑",tc:"var(--champ)"},
+    {n:"Alex",c:"Guadalajara",a:"got a <em>match</em> 1 min ago",t:"💘",tc:"var(--gold)"},
+    {n:"Chloe",c:"Melbourne",a:"tipped 50 credits in <em>Luna's</em> live",t:"💎",tc:"var(--gold-hi)"},
+    {n:"Sofi",c:"Rosario",a:"claimed a <em>welcome bonus</em>",t:"🎁",tc:"var(--gold-hi)"},
+    {n:"Tyler",c:"Houston, TX",a:"sent 200 likes to the live",t:"❤️",tc:"var(--red)"},
+    {n:"Olivia",c:"Vancouver",a:"bought the welcome pack",t:"🛍️",tc:"var(--gold)"},
+    {n:"Noah",c:"New York",a:"subscribed to <em>Dating Premium</em>",t:"👑",tc:"var(--champ)"},
+    {n:"Isla",c:"Perth",a:"liked <em>Sasha's</em> live",t:"❤️",tc:"var(--red)"},
+    {n:"Mason",c:"Los Angeles, CA",a:"tipped 250 credits in <em>Nadia's</em> live",t:"💎",tc:"var(--gold-hi)"}
+  ],
+  toastSmall:"less than a minute ago",
+  aiLines:["Hey you… finally 💜","How was your day? Tell me everything 😏","I've been waiting for you. Literally.","Don't leave me on read… 🙈"]
+}};
+
+const urlLang = new URLSearchParams(location.search).get('lang');
+const navLang = (navigator.languages && navigator.languages[0]) || navigator.language || 'es';
+const LANG = urlLang ? (urlLang.toLowerCase().startsWith('en')?'en':'es')
+                     : (navLang.toLowerCase().startsWith('es')?'es':'en');
+const T = I18N[LANG];
+const fmt = n => Math.round(n).toLocaleString(T.locale);
+
+/* ═══════════ 2. CONTADORES — random walk ±(1..21) ═══════════ */
+const vals = { live:2931, matches:12408, ai:312, dates:1287, iaOnline:2418 };
+const rndStep = () => (1 + Math.floor(Math.random()*21)) * (Math.random() < .5 ? -1 : 1);
+const walk = k => { vals[k] += rndStep(); if(vals[k] < 12) vals[k] += 25; };
+
+function tickUpd(){
+  const set=(sel,v)=>{ const e=$(sel); if(e) e.textContent=v; };
+  set('#liveCount', fmt(vals.live));
+  set('#matchCount', fmt(vals.matches));
+  set('#aiHour', fmt(vals.ai));
+  set('#iaLive', '+'+fmt(vals.iaOnline));
+  $$('[data-tk="live"]').forEach(e=>e.textContent=fmt(vals.live));
+  $$('[data-tk="match"]').forEach(e=>e.textContent=fmt(vals.matches));
+  $$('[data-tk="ai"]').forEach(e=>e.textContent=fmt(vals.ai));
+}
+function lpUpd(){ const e=$('#lp-count'); if(e) e.textContent = fmt(vals.live)+' '+T.online; }
+
+function buildTicker(){
+  const one = T.ticker.map(s=>`<span>${s}</span>`).join('');
+  $('#tickerIn').innerHTML = one + one;
+}
+function applyLang(){
+  document.documentElement.lang = LANG;
+  document.title = T.metaT;
+  document.querySelector('meta[name="description"]').setAttribute('content', T.metaD);
+  $$('[data-i18n]').forEach(el=>{
+    const k = el.dataset.i18n;
+    if(T[k] !== undefined) el.textContent = T[k];
+  });
+  ['h1a','h1b','h1c'].forEach(k=>{
+    const el = document.querySelector(`.scr[data-i18n="${k}"]`);
+    if(el) el.dataset.text = T[k];
+  });
+  $$('.pill .pt').forEach((el,i)=> el.textContent = T.pills[i]);
+  $('#prevBtn').setAttribute('aria-label', T.arrPrev);
+  $('#nextBtn').setAttribute('aria-label', T.arrNext);
+  buildTicker(); tickUpd(); lpUpd();
+}
+
+/* ═══════════ 3. CARRUSEL ═══════════ */
+const car=$('#car'), track=$('#track'), slides=$$('.slide'),
+      dots=$$('#dots button'), pills=$$('.pill'), N=slides.length;
+let idx=0, timer=null, baseX=0, dragging=false, sx=0, dx=0;
+
+const slideW=()=>slides[0].offsetWidth;
+const gap  =()=>parseFloat(getComputedStyle(track).gap)||24;
+function layout(){ const w = innerWidth<760 ? '86%' : '76%'; track.style.setProperty('--sw',w); slides.forEach(s=>s.style.setProperty('--sw',w)); }
+function update(){
+  const off=(car.querySelector('.car-vp').clientWidth-slideW())/2 - idx*(slideW()+gap());
+  track.style.transform=`translateX(${off}px)`; baseX=off;
+  slides.forEach((s,i)=>s.classList.toggle('on',i===idx));
+  dots.forEach((d,i)=>d.classList.toggle('on',i===idx));
+  pills.forEach((p,i)=>p.classList.toggle('on',i===idx));
+}
+function go(i){ idx=(i+N)%N; update(); restart(); }
+function restart(){ if(RM) return; clearInterval(timer); timer=setInterval(()=>go(idx+1),7000); }
+
+$('#prevBtn').onclick=()=>go(idx-1);
+$('#nextBtn').onclick=()=>go(idx+1);
+dots.forEach(d=>d.onclick=()=>go(+d.dataset.i));
+pills.forEach(p=>p.onclick=()=>go(+p.dataset.i));
+
+track.addEventListener('pointerdown',e=>{
+  dragging=true; sx=e.clientX; dx=0;
+  track.classList.add('drag'); track.setPointerCapture(e.pointerId);
+  clearInterval(timer);
+});
+track.addEventListener('pointermove',e=>{
+  if(!dragging) return; dx=e.clientX-sx;
+  track.style.transform=`translateX(${baseX+dx}px)`;
+});
+function endDrag(){
+  if(!dragging) return; dragging=false; track.classList.remove('drag');
+  if(Math.abs(dx)>70) idx = dx<0 ? Math.min(idx+1,N-1) : Math.max(idx-1,0);
+  update(); restart();
+}
+track.addEventListener('pointerup',endDrag);
+track.addEventListener('pointercancel',endDrag);
+car.addEventListener('mouseenter',()=>clearInterval(timer));
+car.addEventListener('mouseleave',restart);
+car.tabIndex=0;
+car.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight') go(idx+1);
+  if(e.key==='ArrowLeft')  go(idx-1);
+});
+addEventListener('resize',()=>{layout();update();});
+addEventListener('orientationchange',()=>setTimeout(()=>{layout();update();},150));
+
+/* ═══════════ 4. Scramble del titular ═══════════ */
+const CHARS='!<>-_\\/[]{}=+*^?#%&$';
+function scramble(el,delay){
+  const txt=el.dataset.text; if(RM){el.textContent=txt;return;}
+  let p=0; el.textContent='';
+  setTimeout(function step(){
+    p+=Math.max(1,Math.round(txt.length/18));
+    let out='';
+    for(let i=0;i<txt.length;i++) out += i<p ? txt[i] : CHARS[Math.random()*CHARS.length|0];
+    el.textContent=out;
+    if(p<txt.length) requestAnimationFrame(step); else el.textContent=txt;
+  },delay);
+}
+
+/* ═══════════ 5. Feed en vivo ═══════════ */
+const feed=$('#feed'); let fi=0;
+function pushFeed(){
+  const d=T.feed[fi++%T.feed.length];
+  const li=document.createElement('li'); li.className='fi'; li.style.setProperty('--acc',d.acc);
+  li.innerHTML=`<img src="https://picsum.photos/seed/${d.seed}/40/40" alt=""><p>${d.t} <strong>${d.n}</strong> · ${d.c} — ${d.a}<small>${T.secAgo}</small></p>`;
+  feed.prepend(li);
+  while(feed.children.length>5) feed.lastChild.remove();
+}
+
+/* ═══════════ 6. Chat IA con roster rotativo ═══════════ */
+const girls=['Victoria','Mary','Susan','Luna','Scarlet'];
+const girlEls=$$('.ia-girl');
+const aiMsg=$('#aiMsg'), aiWho=$('#aiWho');
+let aiI=0, gi=0;
+function setGirl(i){
+  gi=i%girls.length;
+  girlEls.forEach((g,j)=>g.classList.toggle('on',j===gi));
+  aiWho.textContent = girls[gi].toUpperCase()+' · '+T.iWho;
+}
+function typeLine(){
+  setGirl(gi + (aiI>0 ? 1 : 0));
+  const line=T.aiLines[aiI++%T.aiLines.length];
+  aiMsg.innerHTML='<span class="typing"><i></i><i></i><i></i></span>';
+  setTimeout(()=>{
+    aiMsg.textContent=''; let c=0;
+    (function tick(){
+      if(c<=line.length){ aiMsg.textContent=line.slice(0,c++); setTimeout(tick, RM?5:38); }
+      else setTimeout(typeLine,2800);
+    })();
+  }, RM?200:1100);
+}
+
+/* ═══════════ 7. TESTIMONIOS — rotan de 4 en 4 ═══════════ */
+const tmGrid=$('#tmGrid'); let tmStart=0;
+const starsStr=s=>'★'.repeat(s)+'☆'.repeat(5-s);
+const roleTxt=r=> r==='d'?T.roleD : r==='c'?T.roleC : T.roleI;
+function renderTms(){
+  let html='';
+  for(let k=0;k<4;k++){
+    const d=T.tms[(tmStart+k)%T.tms.length];
+    const seed='tm-'+d.n.toLowerCase().replace(/[^a-zñ]/g,'');
+    html+=`<div class="tm" style="animation-delay:${k*90}ms">
+      <span class="stars">${starsStr(d.s)}</span>
+      <p>"${d.p}"</p>
+      <div class="who"><img src="https://picsum.photos/seed/${seed}/80/80" alt="">
+      <span><b>${d.n}</b><small>${d.c} · ${roleTxt(d.r)}</small></span></div>
+    </div>`;
+  }
+  tmGrid.innerHTML=html;
+}
+function rotateTms(){
+  tmStart=(tmStart+4)%T.tms.length;
+  if(RM){ renderTms(); return; }
+  tmGrid.classList.add('fade');
+  setTimeout(()=>{ renderTms(); tmGrid.classList.remove('fade'); },320);
+}
+
+/* ═══════════ 8. Stats con count-up + deriva ═══════════ */
+let statsCounted=false;
+function countUp(el,target,done){
+  if(RM){ el.textContent=fmt(target); done&&done(); return; }
+  const st=performance.now(), dur=1500;
+  (function fr(now){
+    const k=Math.min(1,(now-st)/dur), e=1-Math.pow(1-k,3);
+    el.textContent=fmt(target*e);
+    if(k<1) requestAnimationFrame(fr); else done&&done();
+  })(st);
+}
+const statsIO=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting && !statsCounted){
+    statsCounted=true;
+    countUp($('#st-matches'), vals.matches);
+    countUp($('#st-live'),    vals.live);
+    countUp($('#st-ai'),      vals.ai);
+    countUp($('#st-dates'),   vals.dates);
+    statsIO.disconnect();
+  }
+}),{threshold:.4});
+statsIO.observe($('#statsSec'));
+
+/* ═══════════ 9. Reveals + pasos + FAQ + barra + toasts ═══════════ */
+const rvIO=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){ e.target.classList.add('in'); rvIO.unobserve(e.target); }
+}),{threshold:.12});
+$$('.rv').forEach(el=>rvIO.observe(el));
+
+const stepIO=new IntersectionObserver(es=>es.forEach(e=>{
+  e.target.classList.toggle('on',e.isIntersecting);
+}),{rootMargin:'-42% 0px -42%'});
+$$('.step').forEach(s=>stepIO.observe(s));
+
+$$('details').forEach(d=>d.addEventListener('toggle',()=>{
+  if(d.open) $$('details').forEach(o=>{ if(o!==d) o.open=false; });
+}));
+
+const sbar=$('#sbar'), offersTop=$('#ofertas').offsetTop;
+addEventListener('scroll',()=>{
+  sbar.classList.toggle('show', scrollY>offersTop-160);
+},{passive:true});
+
+const toasts=$('#toasts'); let ti=0;
+function showToast(){
+  if(document.hidden) return;
+  const d=T.toasts[ti++%T.toasts.length];
+  const el=document.createElement('div'); el.className='toast'; el.style.setProperty('--tc',d.tc);
+  el.innerHTML=`<img src="https://picsum.photos/seed/toast-${d.n.toLowerCase()}/40/40" alt=""><p>${d.t} <strong>${d.n}</strong> · ${d.c} — ${d.a}<small>${T.toastSmall}</small></p>`;
+  toasts.prepend(el);
+  while(toasts.children.length>2) toasts.firstChild.remove();
+  setTimeout(()=>{ el.classList.add('out'); setTimeout(()=>el.remove(),450); },5200);
+}
+
+/* ═══════════ 10. BANNER PUBLICITARIO — solo móvil, se oculta al 15% de scroll ═══════════ */
+const adTop=$('#adTop');
+if(adTop && innerWidth<=760){
+  window.atOptions={
+    'key' : 'f36610643c34bd5f000dae3e7657aaf4',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+  const adScript=document.createElement('script');
+  adScript.src='https://onionclose.com/f36610643c34bd5f000dae3e7657aaf4/invoke.js';
+  adTop.appendChild(adScript);
+
+  let adGone=false;
+  const adCheck=()=>{
+    if(adGone) return;
+    const max=document.documentElement.scrollHeight-innerHeight;
+    if(max>0 && scrollY>max*0.15){
+      adGone=true;
+      adTop.classList.add('hide');
+      document.body.classList.add('ad-gone');
+    }
+  };
+  addEventListener('scroll',adCheck,{passive:true});
+  adCheck();
+}
+
+/* ═══════════ 11. ARRANQUE ═══════════ */
+applyLang();
+layout(); update(); restart();
+$$('.scr').forEach((el,i)=>scramble(el,300+i*350));
+for(let i=0;i<4;i++) pushFeed();
+setInterval(pushFeed, RM?5000:2700);
+typeLine();
+renderTms();
+setInterval(rotateTms,10000);
+
+setInterval(()=>{
+  ['live','matches','ai','dates','iaOnline'].forEach(walk);
+  tickUpd(); lpUpd();
+  if(statsCounted){
+    $('#st-matches').textContent=fmt(vals.matches);
+    $('#st-live').textContent   =fmt(vals.live);
+    $('#st-ai').textContent     =fmt(vals.ai);
+    $('#st-dates').textContent  =fmt(vals.dates);
+  }
+},3400);
+
+setTimeout(showToast,5000);
+setInterval(showToast,15000);
+})();
+</script>
+</body>
+</html>
