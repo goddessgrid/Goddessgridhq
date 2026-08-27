@@ -13,6 +13,7 @@
 <style>
 /* ============================================================
    GODDESSGRIDHQ — negro + oro · i18n ES/EN · 100% RESPONSIVE
+   Perfiles dinámicos con caras reales (randomuser.me)
    ============================================================ */
 :root{
   --bg:#080604; --bg2:#0e0b06; --panel:#151006; --panel2:#100c05;
@@ -114,7 +115,7 @@ h1 .l2{display:block;margin-top:10px}
 #feed{list-style:none;min-height:262px}
 .fi{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px dashed rgba(242,193,78,.14);animation:fin .5s ease}
 @keyframes fin{from{opacity:0;transform:translateY(-10px)}}
-.fi img{width:36px;height:36px;border-radius:50%;border:2px solid var(--acc,var(--gold));flex:0 0 auto}
+.fi img{width:36px;height:36px;border-radius:50%;border:2px solid var(--acc,var(--gold));flex:0 0 auto;object-fit:cover}
 .fi p{font-size:13.5px;line-height:1.4;min-width:0}
 .fi em{font-style:normal;font-weight:800;color:var(--acc,var(--gold))}
 .fi small{display:block;font-size:11px;color:var(--muted)}
@@ -175,6 +176,21 @@ h1 .l2{display:block;margin-top:10px}
 .s-proof{margin-top:auto;display:flex;align-items:center;gap:8px;font:700 12.5px var(--fb);
   color:var(--acc);background:var(--acc-soft);border:1px dashed color-mix(in srgb,var(--acc) 45%,transparent);
   border-radius:10px;padding:9px 13px;flex-wrap:wrap}
+
+/* ══════════ GRILLA DE USUARIOS DINÁMICA (Citas y Cams) ══════════ */
+.users-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(80px,1fr));gap:10px;margin:14px 0;padding:12px;
+  background:rgba(0,0,0,.3);border-radius:10px;border:1px solid var(--line)}
+.user-card{display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 4px;
+  background:rgba(255,255,255,.03);border-radius:8px;transition:.2s;cursor:pointer;position:relative;
+  animation:tmin .5s both}
+.user-card:hover{background:rgba(242,193,78,.08);transform:translateY(-2px)}
+.user-card img{width:48px;height:48px;border-radius:50%;border:2px solid var(--acc);object-fit:cover}
+.user-card .name{font-size:11px;font-weight:700;color:var(--ink);text-align:center;line-height:1.2}
+.user-card .meta{font-size:10px;color:var(--muted);text-align:center}
+.user-card .live-dot{position:absolute;top:6px;right:6px;width:8px;height:8px;border-radius:50%;
+  background:var(--red);border:2px solid #100c05;animation:beat 1.2s infinite}
+.user-card .viewers{position:absolute;bottom:6px;right:6px;font-size:9px;font-weight:800;
+  color:var(--gold);background:#0d0903e6;padding:2px 6px;border-radius:4px}
 
 /* Roster IA */
 .ia-roster{background:rgba(255,227,160,.05);border:1px solid rgba(255,227,160,.22);border-radius:12px;padding:11px 13px}
@@ -341,7 +357,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 120px;color:var(--muted);
 .toast{display:flex;align-items:center;gap:12px;background:#171006;border:1px solid rgba(242,193,78,.18);
   border-left:3px solid var(--tc,var(--gold));border-radius:11px;padding:11px 16px;
   box-shadow:0 16px 44px rgba(0,0,0,.5);animation:tin .5s cubic-bezier(.2,.8,.2,1)}
-.toast img{width:34px;height:34px;border-radius:50%;flex:0 0 auto}
+.toast img{width:34px;height:34px;border-radius:50%;flex:0 0 auto;object-fit:cover}
 .toast p{font-size:12.5px;line-height:1.4;min-width:0}
 .toast em{font-style:normal;font-weight:800;color:var(--tc,var(--gold))}
 .toast small{display:block;font-size:10.5px;color:var(--muted)}
@@ -366,6 +382,8 @@ footer{border-top:1px solid var(--line);padding:40px 0 120px;color:var(--muted);
     box-shadow:10px 0 14px -10px rgba(0,0,0,.9)}
   #toasts{left:12px;right:12px;max-width:none}
   .toast{max-width:100%}
+  .users-grid{grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:8px;padding:10px}
+  .user-card img{width:42px;height:42px}
 }
 @media (max-width:600px){
   .tm{width:100%;transform:none}
@@ -398,6 +416,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 120px;color:var(--muted);
   .cmp-c{padding:11px 12px}
   .final-box p{font-size:14.5px}
   footer{padding-bottom:130px}
+  .users-grid{grid-template-columns:repeat(3,1fr)}
 }
 @media (max-width:380px){
   .logo{font-size:12px}
@@ -405,6 +424,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 120px;color:var(--muted);
   .stats-g{gap:14px}
   .stat b{font-size:1.35rem}
   .pill{padding:9px 13px;gap:6px}
+  .users-grid{grid-template-columns:repeat(2,1fr)}
 }
 
 @media (prefers-reduced-motion: reduce){
@@ -511,13 +531,16 @@ footer{border-top:1px solid var(--line);padding:40px 0 120px;color:var(--muted);
             <div class="s-body">
               <h3 data-i18n="dH">CITAS PREMIUM</h3>
               <p class="s-tag" data-i18n="dTag">Conoce solteras verificadas cerca de ti esta misma noche.</p>
+
+              <!-- Grilla dinámica generada por JS (caras reales, nombres y distancias aleatorias) -->
+              <div class="users-grid" id="gridDates"></div>
+
               <ul class="s-list">
                 <li data-i18n="dL1">Perfiles 100% verificados con foto</li>
                 <li data-i18n="dL2">Matching por afinidad real, no por azar</li>
                 <li data-i18n="dL3">Chat libre desde el minuto uno</li>
               </ul>
               <div class="s-proof">⚡ <span id="matchCount">12.408</span>&nbsp;<span data-i18n="dProof">matches hoy</span></div>
-              <!-- 🔗 ENLACE CPA · CITAS -->
               <a href="https://safeoffers.pro/a/v2136typAyUoGP6" target="_blank" rel="noopener noreferrer" class="cta"><span data-i18n="dCta">QUIERO MI CITA →</span><small data-i18n="dSub">Crea tu perfil en 30 segundos</small></a>
             </div>
           </article>
@@ -550,14 +573,17 @@ footer{border-top:1px solid var(--line);padding:40px 0 120px;color:var(--muted);
             <div class="s-body">
               <h3 data-i18n="cH">SHOWS EN VIVO</h3>
               <p class="s-tag" data-i18n="cTag">Modelos reales, chat directo y tú decides qué ver.</p>
+
+              <!-- Grilla dinámica generada por JS (viewers en vivo que cambian cada pocos segundos) -->
+              <div class="users-grid" id="gridCams"></div>
+
               <ul class="s-list">
                 <li data-i18n="cL1">Miles de modelos en línea 24/7</li>
                 <li data-i18n="cL2">Chat privado y modo incógnito</li>
                 <li data-i18n="cL3">Shows para todos los gustos</li>
               </ul>
               <div class="s-proof">🔴 <span id="liveCount">2.931</span>&nbsp;<span data-i18n="cProof">modelos conectadas ahora</span></div>
-              <!-- 🔗 ENLACE CPA · CAMS -->
-              <a href="https://t.frtayb.com/416028/3664/0?target=banners&amp;po=6533&amp;aff_sub5=SF_006OG000004lmDN" target="_blank" rel="noopener noreferrer" class="cta"><span data-i18n="cCta">VER SHOWS EN VIVO →</span><small data-i18n="cSub">100% discreto · Modo incógnito</small></a>
+              <a href="https://t.frtayb.com/416028/3664/0?target=banners&po=6533&aff_sub5=SF_006OG000004lmDN" target="_blank" rel="noopener noreferrer" class="cta"><span data-i18n="cCta">VER SHOWS EN VIVO →</span><small data-i18n="cSub">100% discreto · Modo incógnito</small></a>
             </div>
           </article>
 
@@ -617,7 +643,6 @@ footer{border-top:1px solid var(--line);padding:40px 0 120px;color:var(--muted);
                 <li data-i18n="iL3">Cero juicios, cero esperas</li>
               </ul>
               <div class="s-proof">🤖 <span id="aiHour">312</span>&nbsp;<span data-i18n="iProof">creadas en la última hora</span></div>
-              <!-- 🔗 ENLACE CPA · NOVIA IA -->
               <a href="https://t.vlmai-5.com/416028/7793?aff_sub5=SF_006OG000004lmDN" target="_blank" rel="noopener noreferrer" class="cta"><span data-i18n="iCta">CREAR MI NOVIA IA →</span><small data-i18n="iSub">Totalmente anónimo · Disponible 24/7</small></a>
             </div>
           </article>
@@ -1048,7 +1073,89 @@ const LANG = urlLang ? (urlLang.toLowerCase().startsWith('en')?'en':'es')
 const T = I18N[LANG];
 const fmt = n => Math.round(n).toLocaleString(T.locale);
 
-/* ═══════════ 2. CONTADORES — random walk ±(1..21) ═══════════ */
+/* ═══════════ 2. PERFILES DINÁMICOS — caras reales + rotación ═══════════ */
+const faceW = i => `https://randomuser.me/api/portraits/women/${i}.jpg`;
+const faceM = i => `https://randomuser.me/api/portraits/men/${i}.jpg`;
+const fbImg = (t,n) => `https://picsum.photos/seed/${t}-${String(n).toLowerCase().replace(/[^a-z0-9]/g,'')}/80/80`;
+const rnd = (a,b) => a + Math.floor(Math.random()*(b-a+1));
+const hashN = s => { let h=7; for(let i=0;i<s.length;i++){ h=(h*31+s.charCodeAt(i))%100; } return h; };
+const MALE_NAMES = new Set(["Jake","Diego","Liam","Tyler","Noah","Mason","Iván","Ivan","Marco","Álex","Alex","Kevin","Valen","Dani","Javi","Andrés","Carlos","Bruno","Noah"]);
+const faceFor = n => MALE_NAMES.has(n) ? faceM(hashN(n)) : faceW(hashN(n));
+
+const NAMES_F = {
+  es:["Sofía","Valentina","Camila","Luciana","Mariana","Daniela","Gabriela","Fernanda","Isabela","Antonia","Julieta","Martina","Renata","Paula","Sara","Emma","Vera","Olivia","Carla","Noa","Aitana","Lucía","Carmen","Lola","Alba","Irene","Nerea","Claudia","Elena","Marina","Andrea","Rocío","Inés","Alicia","Vega","Abril","Luna","Candela","Ariadna","Jimena"],
+  en:["Emily","Olivia","Ava","Sophia","Isabella","Mia","Charlotte","Amelia","Harper","Evelyn","Abigail","Madison","Scarlett","Victoria","Luna","Grace","Chloe","Penelope","Layla","Riley","Zoey","Nora","Lily","Eleanor","Hannah","Lillian","Addison","Aubrey","Ellie","Stella","Natalie","Zoe","Leah","Hazel","Violet","Aurora","Savannah","Audrey","Brooklyn","Bella"]
+};
+
+const usedFaces = new Set();
+const dateState = [], camState = [];
+
+function pickFace(){
+  let f; do { f = rnd(0,99); } while(usedFaces.has(f));
+  usedFaces.add(f); return f;
+}
+function makeDate(){
+  const pool = NAMES_F[LANG];
+  return { face:pickFace(), name:pool[rnd(0,pool.length-1)], age:rnd(19,34), km:rnd(1,15) };
+}
+function makeCam(){
+  const pool = NAMES_F[LANG];
+  return { face:pickFace(), name:pool[rnd(0,pool.length-1)], viewers:rnd(300,2600) };
+}
+const distTxt = km => LANG==='es' ? `${km} km` : `${Math.max(1,Math.round(km*0.62))} mi`;
+const kFmt = v => v>=1000 ? (v/1000).toLocaleString(T.locale,{maximumFractionDigits:1})+'k' : String(v);
+
+function renderDates(){
+  $('#gridDates').innerHTML = dateState.map(p=>`
+    <div class="user-card">
+      <img src="${faceW(p.face)}" alt="" onerror="this.onerror=null;this.src='${fbImg('date',p.name)}'">
+      <span class="name">${p.name}, ${p.age}</span>
+      <span class="meta">${distTxt(p.km)}</span>
+    </div>`).join('');
+}
+function renderCams(){
+  $('#gridCams').innerHTML = camState.map(p=>`
+    <div class="user-card">
+      <span class="live-dot"></span>
+      <span class="viewers">${kFmt(p.viewers)}</span>
+      <img src="${faceW(p.face)}" alt="" onerror="this.onerror=null;this.src='${fbImg('cam',p.name)}'">
+      <span class="name">${p.name}</span>
+      <span class="meta">LIVE</span>
+    </div>`).join('');
+}
+function initGrids(){
+  for(let i=0;i<6;i++){ dateState.push(makeDate()); camState.push(makeCam()); }
+  renderDates(); renderCams();
+}
+
+/* Viewers de cams cambian cada 4 s (impresión de actividad real) */
+setInterval(()=>{
+  camState.forEach(p=>{ p.viewers = Math.max(120, p.viewers + rnd(-80,95)); });
+  const els = $$('#gridCams .viewers');
+  els.forEach((el,i)=>{ if(camState[i]) el.textContent = kFmt(camState[i].viewers); });
+}, 4000);
+
+/* Rotación de perfiles cada 20–30 s (una tarjeta de cada grilla) */
+function swapOne(state, render, maker, gridSel){
+  const i = rnd(0, state.length-1);
+  const cards = $$(gridSel+' .user-card');
+  const el = cards[i];
+  if(el && !RM){ el.style.transition='opacity .3s,transform .3s'; el.style.opacity='0'; el.style.transform='scale(.8)'; }
+  setTimeout(()=>{
+    usedFaces.delete(state[i].face);
+    state[i] = maker();
+    render();
+  }, RM?0:300);
+}
+function scheduleRotate(){
+  setTimeout(()=>{
+    swapOne(dateState, renderDates, makeDate, '#gridDates');
+    swapOne(camState,  renderCams,  makeCam,  '#gridCams');
+    scheduleRotate();
+  }, rnd(20000,30000));
+}
+
+/* ═══════════ 3. CONTADORES — random walk ±(1..21) ═══════════ */
 const vals = { live:2931, matches:12408, ai:312, dates:1287, iaOnline:2418 };
 const rndStep = () => (1 + Math.floor(Math.random()*21)) * (Math.random() < .5 ? -1 : 1);
 const walk = k => { vals[k] += rndStep(); if(vals[k] < 12) vals[k] += 25; };
@@ -1087,7 +1194,7 @@ function applyLang(){
   buildTicker(); tickUpd(); lpUpd();
 }
 
-/* ═══════════ 3. CARRUSEL ═══════════ */
+/* ═══════════ 4. CARRUSEL ═══════════ */
 const car=$('#car'), track=$('#track'), slides=$$('.slide'),
       dots=$$('#dots button'), pills=$$('.pill'), N=slides.length;
 let idx=0, timer=null, baseX=0, dragging=false, sx=0, dx=0;
@@ -1136,7 +1243,7 @@ car.addEventListener('keydown',e=>{
 addEventListener('resize',()=>{layout();update();});
 addEventListener('orientationchange',()=>setTimeout(()=>{layout();update();},150));
 
-/* ═══════════ 4. Scramble del titular ═══════════ */
+/* ═══════════ 5. Scramble del titular ═══════════ */
 const CHARS='!<>-_\\/[]{}=+*^?#%&$';
 function scramble(el,delay){
   const txt=el.dataset.text; if(RM){el.textContent=txt;return;}
@@ -1150,17 +1257,17 @@ function scramble(el,delay){
   },delay);
 }
 
-/* ═══════════ 5. Feed en vivo ═══════════ */
+/* ═══════════ 6. Feed en vivo (avatares con caras reales coherentes) ═══════════ */
 const feed=$('#feed'); let fi=0;
 function pushFeed(){
   const d=T.feed[fi++%T.feed.length];
   const li=document.createElement('li'); li.className='fi'; li.style.setProperty('--acc',d.acc);
-  li.innerHTML=`<img src="https://picsum.photos/seed/${d.seed}/40/40" alt=""><p>${d.t} <strong>${d.n}</strong> · ${d.c} — ${d.a}<small>${T.secAgo}</small></p>`;
+  li.innerHTML=`<img src="${faceFor(d.n)}" alt="" onerror="this.onerror=null;this.src='https://picsum.photos/seed/${d.seed}/40/40'"><p>${d.t} <strong>${d.n}</strong> · ${d.c} — ${d.a}<small>${T.secAgo}</small></p>`;
   feed.prepend(li);
   while(feed.children.length>5) feed.lastChild.remove();
 }
 
-/* ═══════════ 6. Chat IA con roster rotativo ═══════════ */
+/* ═══════════ 7. Chat IA con roster rotativo ═══════════ */
 const girls=['Victoria','Mary','Susan','Luna','Scarlet'];
 const girlEls=$$('.ia-girl');
 const aiMsg=$('#aiMsg'), aiWho=$('#aiWho');
@@ -1183,7 +1290,7 @@ function typeLine(){
   }, RM?200:1100);
 }
 
-/* ═══════════ 7. TESTIMONIOS — rotan de 4 en 4 ═══════════ */
+/* ═══════════ 8. TESTIMONIOS — rotan de 4 en 4 ═══════════ */
 const tmGrid=$('#tmGrid'); let tmStart=0;
 const starsStr=s=>'★'.repeat(s)+'☆'.repeat(5-s);
 const roleTxt=r=> r==='d'?T.roleD : r==='c'?T.roleC : T.roleI;
@@ -1208,7 +1315,7 @@ function rotateTms(){
   setTimeout(()=>{ renderTms(); tmGrid.classList.remove('fade'); },320);
 }
 
-/* ═══════════ 8. Stats con count-up + deriva ═══════════ */
+/* ═══════════ 9. Stats con count-up + deriva ═══════════ */
 let statsCounted=false;
 function countUp(el,target,done){
   if(RM){ el.textContent=fmt(target); done&&done(); return; }
@@ -1231,7 +1338,7 @@ const statsIO=new IntersectionObserver(es=>es.forEach(e=>{
 }),{threshold:.4});
 statsIO.observe($('#statsSec'));
 
-/* ═══════════ 9. Reveals + pasos + FAQ + barra + toasts ═══════════ */
+/* ═══════════ 10. Reveals + pasos + FAQ + barra + toasts ═══════════ */
 const rvIO=new IntersectionObserver(es=>es.forEach(e=>{
   if(e.isIntersecting){ e.target.classList.add('in'); rvIO.unobserve(e.target); }
 }),{threshold:.12});
@@ -1256,13 +1363,13 @@ function showToast(){
   if(document.hidden) return;
   const d=T.toasts[ti++%T.toasts.length];
   const el=document.createElement('div'); el.className='toast'; el.style.setProperty('--tc',d.tc);
-  el.innerHTML=`<img src="https://picsum.photos/seed/toast-${d.n.toLowerCase()}/40/40" alt=""><p>${d.t} <strong>${d.n}</strong> · ${d.c} — ${d.a}<small>${T.toastSmall}</small></p>`;
+  el.innerHTML=`<img src="${faceFor(d.n)}" alt="" onerror="this.onerror=null;this.src='https://picsum.photos/seed/toast-${d.n.toLowerCase()}/40/40'"><p>${d.t} <strong>${d.n}</strong> · ${d.c} — ${d.a}<small>${T.toastSmall}</small></p>`;
   toasts.prepend(el);
   while(toasts.children.length>2) toasts.firstChild.remove();
   setTimeout(()=>{ el.classList.add('out'); setTimeout(()=>el.remove(),450); },5200);
 }
 
-/* ═══════════ 10. BANNER PUBLICITARIO — solo móvil, se oculta al 15% de scroll ═══════════ */
+/* ═══════════ 11. BANNER PUBLICITARIO — solo móvil, se oculta al 15% de scroll ═══════════ */
 const adTop=$('#adTop');
 if(adTop && innerWidth<=760){
   window.atOptions={
@@ -1290,8 +1397,10 @@ if(adTop && innerWidth<=760){
   adCheck();
 }
 
-/* ═══════════ 11. ARRANQUE ═══════════ */
+/* ═══════════ 12. ARRANQUE ═══════════ */
 applyLang();
+initGrids();
+scheduleRotate();
 layout(); update(); restart();
 $$('.scr').forEach((el,i)=>scramble(el,300+i*350));
 for(let i=0;i<4;i++) pushFeed();
